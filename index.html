@@ -612,7 +612,7 @@
         }
 
         if (!auth.currentUser) {
-          setSyncStatus('local', 'Offline Mode');
+          setSyncStatus('local', 'Offline: No Auth');
           return;
         }
 
@@ -643,12 +643,12 @@
           },
           (error) => {
             console.error('Firestore snapshot error:', error.code || error.message, error);
-            setSyncStatus('local', 'Offline Mode');
+            setSyncStatus('local', `Offline (${error.code || 'snapshot'})`);
           }
         );
       } catch (err) {
         console.error('Firebase init fallback:', err.code || err.message, err);
-        setSyncStatus('local', 'Offline Mode');
+        setSyncStatus('local', `Offline (${err.code || 'init'})`);
       }
     }
 
