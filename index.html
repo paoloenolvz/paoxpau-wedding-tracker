@@ -50,8 +50,8 @@
     body {
       background-color: #FDF4F8;
       background-image:
-        linear-gradient(125deg, #FCE7F0 0%, #EDE2FA 28%, #E6F3FC 55%, #FEF3D1 78%, #FCE7F0 100%);
-      background-size: 320% 320%;
+        linear-gradient(125deg, #FBE0EC 0%, #EDE2FA 28%, #DDF0FC 55%, #FDF5D7 78%, #FBE0EC 100%);
+      background-size: 300% 300%;
       animation: loverGradientShift 18s ease-in-out infinite;
       background-attachment: fixed;
     }
@@ -106,30 +106,27 @@
       <div class="pointer-events-none absolute bottom-10 left-16 text-dusty/35 text-xs select-none">✧</div>
       <div class="pointer-events-none absolute bottom-8 right-10 text-terracotta/30 text-base select-none">✧</div>
 
-      <!-- Centered Monogram Logo with Pastel Gradient Ring -->
-      <div class="relative z-10 p-[3px] rounded-full shadow-md"
-           style="background: linear-gradient(135deg, #F5A3C1 0%, #D8B4F8 50%, #89C8F5 100%);">
-        <div class="relative w-36 h-36 sm:w-44 sm:h-44 rounded-full bg-cream-light flex items-center justify-center overflow-hidden">
-          <img
-            src="Gemini_Generated_Image_661dac15fbf0c9f9.jpeg"
-            alt="Pao &amp; Pau Monogram"
-            class="w-full h-full object-contain mix-blend-multiply rounded-full"
-            onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');"
-          />
-          <div class="hidden font-serif-display text-4xl font-bold tracking-tight text-terracotta select-none">
-            P&amp;P
-          </div>
+      <!-- Centered Monogram Logo -->
+      <div class="relative z-10 w-36 h-36 sm:w-44 sm:h-44 rounded-full flex items-center justify-center overflow-hidden">
+        <img
+          src="Gemini_Generated_Image_661dac15fbf0c9f9.jpeg"
+          alt="Pao &amp; Pau Monogram"
+          class="w-full h-full object-contain mix-blend-multiply rounded-full"
+          onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');"
+        />
+        <div class="hidden font-serif-display text-5xl font-bold tracking-tight text-terracotta select-none">
+          P&amp;P
         </div>
       </div>
 
       <!-- Header Info Below Logo -->
       <div class="relative z-10 w-full flex flex-col items-center text-center gap-3.5">
         <div class="space-y-2">
-          <div class="flex flex-wrap items-center justify-center gap-2">
-            <span class="px-3.5 py-1 rounded-full text-[11px] font-bold tracking-widest uppercase bg-white/80 backdrop-blur-sm text-terracotta-dark border border-terracotta/25 shadow-sm">
+          <div class="flex flex-wrap items-center justify-center gap-3">
+            <span class="px-2 py-0.5 text-[11px] font-bold tracking-widest uppercase text-terracotta-dark">
               January 22, 2028
             </span>
-            <span id="sync-badge" class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full text-[11px] font-semibold border bg-white/80 backdrop-blur-sm text-dusty-dark border-dusty/25 shadow-sm">
+            <span id="sync-badge" class="inline-flex items-center gap-1.5 px-2 py-0.5 text-[11px] font-semibold text-dusty-dark">
               <span id="sync-dot" class="w-2 h-2 rounded-full bg-dusty"></span>
               <span id="sync-text">Connecting...</span>
             </span>
@@ -153,8 +150,8 @@
         </div>
 
         <!-- Countdown & Actions -->
-        <div class="flex flex-col sm:flex-row items-center justify-center gap-3 pt-1">
-          <div class="flex items-center gap-5 bg-white/80 backdrop-blur-md rounded-2xl border border-white shadow-md px-6 py-2.5">
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-4 pt-1">
+          <div class="flex items-center gap-5 px-4 py-1.5">
             <div class="text-center min-w-[3.5rem]">
               <div id="countdown-months" class="font-serif-display text-3xl font-bold text-terracotta leading-none">0</div>
               <div class="text-[10px] font-bold uppercase tracking-widest text-charcoal-muted mt-1">Months</div>
@@ -167,13 +164,13 @@
           </div>
 
           <div class="no-print flex flex-wrap items-center justify-center gap-2">
-            <button type="button" id="share-link-btn" class="px-4 py-2 text-xs font-semibold rounded-xl border border-white bg-white/85 backdrop-blur-sm text-charcoal shadow-sm hover:bg-white hover:border-terracotta/30 hover:-translate-y-0.5 transition-all">
+            <button type="button" id="share-link-btn" class="px-3.5 py-2 text-xs font-semibold rounded-xl text-charcoal hover:bg-white/40 hover:-translate-y-0.5 transition-all">
               Copy Link
             </button>
-            <button type="button" id="print-btn" class="px-4 py-2 text-xs font-semibold rounded-xl border border-white bg-white/85 backdrop-blur-sm text-charcoal shadow-sm hover:bg-white hover:border-terracotta/30 hover:-translate-y-0.5 transition-all">
+            <button type="button" id="print-btn" class="px-3.5 py-2 text-xs font-semibold rounded-xl text-charcoal hover:bg-white/40 hover:-translate-y-0.5 transition-all">
               Print
             </button>
-            <button type="button" id="reset-btn" class="px-4 py-2 text-xs font-semibold rounded-xl bg-gradient-to-r from-terracotta to-terracotta-dark text-cream-light shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all">
+            <button type="button" id="reset-btn" class="px-4 py-2 text-xs font-semibold rounded-xl bg-gradient-to-r from-terracotta to-terracotta-dark text-cream-light hover:-translate-y-0.5 transition-all">
               Reset
             </button>
           </div>
@@ -182,22 +179,22 @@
     </header>
 
     <!-- Overall Progress Card -->
-    <section class="bg-white/95 backdrop-blur-sm rounded-2xl border border-cream-border shadow-md px-5 py-4 space-y-2.5">
+    <section class="px-2 sm:px-4 py-2 space-y-2.5">
       <div class="flex flex-wrap items-center justify-between gap-2">
         <div class="flex items-center gap-2.5">
           <span class="text-xs font-bold uppercase tracking-widest text-charcoal-muted">Overall Checklist Progress</span>
-          <span id="progress-label" class="px-2.5 py-0.5 rounded-full bg-cream text-xs font-bold text-charcoal border border-cream-border">0 of 0</span>
+          <span id="progress-label" class="px-2.5 py-0.5 rounded-full bg-white/70 backdrop-blur-sm text-xs font-bold text-charcoal border border-white">0 of 0</span>
         </div>
         <span id="progress-pct" class="font-serif-display text-2xl font-bold text-terracotta leading-none">0%</span>
       </div>
-      <div class="w-full h-3 rounded-full bg-cream overflow-hidden border border-cream-border/80 shadow-inner">
+      <div class="w-full h-3 rounded-full bg-white/60 overflow-hidden shadow-inner">
         <div id="progress-bar" class="progress-gradient h-full rounded-full transition-all duration-500 ease-out" style="width: 0%"></div>
       </div>
     </section>
 
     <!-- Primary Page Tabs -->
-    <nav id="primary-tabs-nav" class="no-print flex flex-wrap items-center gap-1.5 bg-cream-light/95 p-1.5 rounded-2xl border border-cream-border shadow-sm">
-      <button type="button" data-page-tab="schedule" class="page-tab-btn px-4 py-2 rounded-xl text-sm font-semibold bg-terracotta text-cream-light shadow-sm transition-all">
+    <nav id="primary-tabs-nav" class="no-print flex flex-wrap items-center justify-center gap-2 sm:gap-2.5 bg-white/55 backdrop-blur-md p-2 rounded-full border border-white/80 shadow-sm w-fit mx-auto">
+      <button type="button" data-page-tab="schedule" class="page-tab-btn px-5 py-2.5 rounded-full text-sm font-semibold bg-gradient-to-r from-terracotta to-dusty text-cream-light shadow-md shadow-terracotta/25 transition-all duration-200 whitespace-nowrap">
         Schedule Tracker
       </button>
       <span id="sheet-tabs-slot" class="contents"></span>
@@ -205,19 +202,19 @@
 
     <!-- TAB 1: Schedule Tracker -->
     <main id="page-schedule" class="space-y-4">
-      <div class="no-print flex flex-wrap items-center justify-between gap-2">
-        <div class="flex items-center gap-1 bg-white p-1 rounded-xl border border-cream-border shadow-sm">
-          <button type="button" data-filter="all" class="filter-btn px-3 py-1 rounded-lg text-xs font-semibold bg-terracotta text-cream-light transition-all">All</button>
-          <button type="button" data-filter="incomplete" class="filter-btn px-3 py-1 rounded-lg text-xs font-semibold text-charcoal-muted hover:bg-cream transition-all">Incomplete</button>
-          <button type="button" data-filter="completed" class="filter-btn px-3 py-1 rounded-lg text-xs font-semibold text-charcoal-muted hover:bg-cream transition-all">Completed</button>
+      <div class="no-print flex flex-col items-center justify-center gap-2 px-1">
+        <div class="inline-flex items-center justify-center gap-1 bg-white/55 backdrop-blur-md p-1.5 rounded-full border border-white/80 shadow-sm">
+          <button type="button" data-filter="all" class="filter-btn inline-flex items-center justify-center px-4 py-1.5 rounded-full text-xs font-semibold leading-none bg-gradient-to-r from-terracotta to-dusty text-cream-light shadow-sm transition-all">All</button>
+          <button type="button" data-filter="incomplete" class="filter-btn inline-flex items-center justify-center px-4 py-1.5 rounded-full text-xs font-semibold leading-none text-charcoal-muted hover:text-charcoal hover:bg-white/60 transition-all">Incomplete</button>
+          <button type="button" data-filter="completed" class="filter-btn inline-flex items-center justify-center px-4 py-1.5 rounded-full text-xs font-semibold leading-none text-charcoal-muted hover:text-charcoal hover:bg-white/60 transition-all">Completed</button>
         </div>
-        <p class="text-xs text-charcoal-muted">Changes sync automatically via Supabase Realtime &amp; LocalStorage.</p>
+        <p class="text-xs text-charcoal-muted text-center">Changes sync automatically via Supabase Realtime &amp; LocalStorage.</p>
       </div>
-      <div id="sections-container" class="space-y-4"></div>
+      <div id="sections-container" class="space-y-5"></div>
     </main>
 
     <!-- SHEET TABS: Rendered as native HTML cards & tables (one tab per sheet) -->
-    <section id="page-sheets" class="hidden bg-white/95 rounded-2xl border border-cream-border shadow-md p-4 sm:p-5 space-y-4">
+    <section id="page-sheets" class="hidden px-2 sm:px-4 py-2 space-y-4">
       <div class="flex flex-wrap items-start justify-between gap-4">
         <div>
           <span class="text-[11px] font-bold uppercase tracking-wider text-dusty-dark">HTML Sheet View</span>
@@ -225,11 +222,11 @@
           <p id="active-sheet-meta" class="text-xs text-charcoal-muted mt-0.5"></p>
         </div>
         <form id="add-sheet-row-form" class="flex flex-wrap items-center gap-2">
-          <input id="new-row-col1" type="text" required placeholder="Col 1" class="px-3 py-1.5 text-xs rounded-xl border border-cream-border bg-cream-light focus:outline-none focus:border-terracotta" />
-          <input id="new-row-col2" type="text" placeholder="Col 2" class="px-3 py-1.5 text-xs rounded-xl border border-cream-border bg-cream-light focus:outline-none focus:border-terracotta" />
-          <input id="new-row-col3" type="text" placeholder="Col 3" class="px-3 py-1.5 text-xs rounded-xl border border-cream-border bg-cream-light focus:outline-none focus:border-terracotta" />
-          <input id="new-row-col4" type="text" placeholder="Col 4" class="px-3 py-1.5 text-xs rounded-xl border border-cream-border bg-cream-light focus:outline-none focus:border-terracotta" />
-          <button type="submit" class="px-3.5 py-1.5 text-xs font-semibold rounded-xl bg-terracotta text-cream-light hover:bg-terracotta-dark transition-colors">
+          <input id="new-row-col1" type="text" required placeholder="Col 1" class="px-3 py-1.5 text-xs rounded-full border border-white/80 bg-white/60 backdrop-blur-sm focus:outline-none focus:bg-white/85 focus:border-terracotta" />
+          <input id="new-row-col2" type="text" placeholder="Col 2" class="px-3 py-1.5 text-xs rounded-full border border-white/80 bg-white/60 backdrop-blur-sm focus:outline-none focus:bg-white/85 focus:border-terracotta" />
+          <input id="new-row-col3" type="text" placeholder="Col 3" class="px-3 py-1.5 text-xs rounded-full border border-white/80 bg-white/60 backdrop-blur-sm focus:outline-none focus:bg-white/85 focus:border-terracotta" />
+          <input id="new-row-col4" type="text" placeholder="Col 4" class="px-3 py-1.5 text-xs rounded-full border border-white/80 bg-white/60 backdrop-blur-sm focus:outline-none focus:bg-white/85 focus:border-terracotta" />
+          <button type="submit" class="px-4 py-1.5 text-xs font-semibold rounded-full bg-gradient-to-r from-terracotta to-dusty text-cream-light shadow-sm hover:opacity-95 transition-opacity">
             + Add Row
           </button>
         </form>
@@ -671,7 +668,7 @@
 
         const itemsHtml = filtered.length
           ? filtered.map((item) => `
-              <label class="flex items-start gap-2.5 py-2 border-b border-cream-border/70 last:border-b-0 cursor-pointer">
+              <label class="flex items-start gap-2.5 py-2 border-b border-white/70 last:border-b-0 cursor-pointer">
                 <input
                   type="checkbox"
                   class="task-checkbox mt-0.5 shrink-0"
@@ -688,23 +685,23 @@
           : `<p class="py-3 text-xs text-charcoal-muted italic">No tasks match this filter.</p>`;
 
         return `
-          <section class="bg-white rounded-2xl border border-cream-border shadow-sm hover:shadow-md transition-shadow overflow-hidden grid grid-cols-1 md:grid-cols-12">
-            <div class="md:col-span-3 bg-gradient-to-br from-terracotta to-terracotta-dark text-cream-light px-5 py-5 flex flex-col items-center justify-center text-center gap-1.5">
+          <section class="bg-white/45 backdrop-blur-md rounded-3xl border border-white/70 shadow-sm hover:shadow-md transition-shadow overflow-hidden grid grid-cols-1 md:grid-cols-12">
+            <div class="md:col-span-3 bg-gradient-to-br from-terracotta/90 via-terracotta to-dusty/85 text-cream-light px-5 py-6 flex flex-col items-center justify-center text-center gap-1.5">
               ${ICONS[section.icon] || ICONS.calendar}
               <h2 class="font-serif-display text-2xl font-semibold leading-tight">${escapeHtml(section.title)}</h2>
               <p class="text-xs text-cream-light/90">${escapeHtml(section.range)}</p>
-              <span class="px-3 py-0.5 rounded-full text-[10px] font-bold tracking-widest uppercase bg-dusty text-cream-light shadow-sm mt-0.5">${escapeHtml(section.priority)}</span>
+              <span class="px-3 py-0.5 rounded-full text-[10px] font-bold tracking-widest uppercase bg-white/25 backdrop-blur-sm text-cream-light mt-0.5">${escapeHtml(section.priority)}</span>
               <p class="text-xs font-medium text-cream-light/95 mt-0.5">${secDone}/${section.items.length} done</p>
             </div>
-            <div class="md:col-span-9 p-4 sm:p-5 flex flex-col justify-between gap-3">
+            <div class="md:col-span-9 p-4 sm:p-6 flex flex-col justify-between gap-3">
               <div>${itemsHtml}</div>
               <form class="add-task-form flex gap-2" data-section-id="${escapeHtml(section.id)}">
-                <input type="text" placeholder="Add a custom task..." class="flex-1 px-3 py-1.5 text-sm rounded-xl border border-cream-border bg-cream-light focus:outline-none focus:border-terracotta" />
-                <button type="submit" class="px-3.5 py-1.5 text-xs font-semibold rounded-xl bg-dusty-soft text-dusty-dark hover:bg-dusty hover:text-cream-light transition-colors">+ Add</button>
+                <input type="text" placeholder="Add a custom task..." class="flex-1 px-4 py-2 text-sm rounded-full border border-white/80 bg-white/60 backdrop-blur-sm focus:outline-none focus:bg-white/85 focus:border-terracotta" />
+                <button type="submit" class="px-4 py-2 text-xs font-semibold rounded-full bg-white/70 text-terracotta-dark border border-white hover:bg-gradient-to-r hover:from-terracotta hover:to-dusty hover:text-cream-light transition-all">+ Add</button>
               </form>
               <div class="space-y-1">
                 <label class="block text-[10px] font-bold tracking-wider uppercase text-charcoal-muted">Notes</label>
-                <textarea rows="2" data-note-section-id="${escapeHtml(section.id)}" placeholder="Add notes..." class="w-full px-3 py-1.5 text-sm rounded-xl border border-cream-border bg-cream-light focus:outline-none focus:border-terracotta resize-y">${escapeHtml(section.notes || '')}</textarea>
+                <textarea rows="2" data-note-section-id="${escapeHtml(section.id)}" placeholder="Add notes..." class="w-full px-4 py-2 text-sm rounded-2xl border border-white/80 bg-white/60 backdrop-blur-sm focus:outline-none focus:bg-white/85 focus:border-terracotta resize-y">${escapeHtml(section.notes || '')}</textarea>
               </div>
             </div>
           </section>
@@ -724,8 +721,10 @@
         const tabKey = `sheet-${idx}`;
         const active = activePageTab === tabKey;
         return `
-          <button type="button" data-page-tab="${tabKey}" class="page-tab-btn px-4 py-2 rounded-xl text-sm font-semibold transition-colors ${
-            active ? 'bg-terracotta text-cream-light' : 'text-charcoal-muted hover:bg-cream'
+          <button type="button" data-page-tab="${tabKey}" class="page-tab-btn px-5 py-2.5 rounded-full text-sm font-semibold transition-all duration-200 whitespace-nowrap ${
+            active
+              ? 'bg-gradient-to-r from-terracotta to-dusty text-cream-light shadow-md shadow-terracotta/25'
+              : 'text-charcoal-muted hover:text-charcoal hover:bg-white/70'
           }">
             ${escapeHtml(sheet.name)}
           </button>
@@ -782,9 +781,9 @@
         : `<tr><td colspan="${current.headers.length + 1}" class="px-4 py-6 text-center text-xs text-charcoal-muted italic">No rows yet. Use "+ Add Row" above to add one.</td></tr>`;
 
       view.innerHTML = `
-        <div class="overflow-x-auto rounded-xl border border-cream-border bg-white">
+        <div class="overflow-x-auto rounded-3xl border border-white/70 bg-white/45 backdrop-blur-md shadow-sm">
           <table class="w-full border-collapse">
-            <thead class="bg-cream"><tr>${thead}<th class="px-3 py-3 text-right text-[11px] font-bold uppercase tracking-wider text-charcoal-muted border-b border-cream-border">Action</th></tr></thead>
+            <thead class="bg-white/50"><tr>${thead}<th class="px-3 py-3 text-right text-[11px] font-bold uppercase tracking-wider text-charcoal-muted border-b border-white/70">Action</th></tr></thead>
             <tbody>${tbody}</tbody>
           </table>
         </div>
@@ -794,9 +793,15 @@
     function renderPageTabs() {
       document.querySelectorAll('.page-tab-btn').forEach((btn) => {
         const active = btn.dataset.pageTab === activePageTab;
-        btn.classList.toggle('bg-terracotta', active);
+        btn.classList.toggle('bg-gradient-to-r', active);
+        btn.classList.toggle('from-terracotta', active);
+        btn.classList.toggle('to-dusty', active);
         btn.classList.toggle('text-cream-light', active);
+        btn.classList.toggle('shadow-md', active);
+        btn.classList.toggle('shadow-terracotta/25', active);
         btn.classList.toggle('text-charcoal-muted', !active);
+        btn.classList.toggle('hover:text-charcoal', !active);
+        btn.classList.toggle('hover:bg-white/70', !active);
       });
       const isSheetTab = activePageTab.startsWith('sheet-');
       document.getElementById('page-schedule')?.classList.toggle('hidden', activePageTab !== 'schedule');
@@ -827,8 +832,11 @@
           currentFilter = btn.dataset.filter || 'all';
           document.querySelectorAll('.filter-btn').forEach((b) => {
             const active = b.dataset.filter === currentFilter;
-            b.classList.toggle('bg-terracotta', active);
+            b.classList.toggle('bg-gradient-to-r', active);
+            b.classList.toggle('from-terracotta', active);
+            b.classList.toggle('to-dusty', active);
             b.classList.toggle('text-cream-light', active);
+            b.classList.toggle('shadow-sm', active);
             b.classList.toggle('text-charcoal-muted', !active);
           });
           renderSections();
