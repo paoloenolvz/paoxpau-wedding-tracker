@@ -4,12 +4,16 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Pao &amp; Pau — 2028 Wedding Progress Hub</title>
+  <!-- Favicon & Apple Touch Icon -->
   <link rel="icon" type="image/jpeg" href="Gemini_Generated_Image_661dac15fbf0c9f9.jpeg" />
   <link rel="apple-touch-icon" href="Gemini_Generated_Image_661dac15fbf0c9f9.jpeg" />
+  <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- Taylor Swift 'Lover' Album Inspired Pastel Theme -->
   <script>
     tailwind.config = {
       theme: {
@@ -58,9 +62,6 @@
     .font-serif-display {
       font-family: 'Cormorant Garamond', Georgia, serif;
     }
-    .header-accent {
-      background: linear-gradient(90deg, #F5A3C1 0%, #D8B4F8 35%, #89C8F5 70%, #FEE59A 100%);
-    }
     .progress-gradient {
       background: linear-gradient(90deg, #E87DA3 0%, #C79DF0 50%, #7BB8E6 100%);
     }
@@ -88,45 +89,53 @@
       clip-path: polygon(14% 44%, 0 65%, 50% 100%, 100% 16%, 80% 0%, 43% 62%);
       background-color: #FFFAFC;
     }
+    /* Hide scrollbar cleanly for mobile horizontal tab scroll */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
     @media print {
       .no-print { display: none !important; }
-      body { background: #ffffff !important; }
+      body { background: #ffffff !important; animation: none !important; }
     }
   </style>
 </head>
 <body class="bg-cream text-charcoal font-sans min-h-screen antialiased">
-  <div class="w-full px-4 sm:px-6 lg:px-8 py-4 sm:py-6 space-y-4">
-    <!-- Top Header & Sync Status -->
-    <header class="relative overflow-hidden px-5 py-7 sm:px-8 sm:py-8 flex flex-col items-center text-center gap-4">
+  <div class="w-full px-3 sm:px-6 lg:px-8 py-4 sm:py-6 space-y-5">
+    <!-- Top Borderless Header & Sync Status -->
+    <header class="relative overflow-hidden px-3 py-5 sm:px-8 sm:py-7 flex flex-col items-center text-center gap-4">
       <!-- Ambient Glowing Orbs & Sparkles -->
       <div class="pointer-events-none absolute -top-16 -left-16 w-52 h-52 rounded-full bg-terracotta/20 blur-3xl"></div>
       <div class="pointer-events-none absolute -bottom-16 -right-16 w-56 h-56 rounded-full bg-dusty/25 blur-3xl"></div>
-      <div class="pointer-events-none absolute top-8 left-8 text-terracotta/30 text-lg select-none">✦</div>
-      <div class="pointer-events-none absolute top-14 right-12 text-dusty-dark/30 text-sm select-none">✦</div>
-      <div class="pointer-events-none absolute bottom-10 left-16 text-dusty/35 text-xs select-none">✧</div>
-      <div class="pointer-events-none absolute bottom-8 right-10 text-terracotta/30 text-base select-none">✧</div>
+      <div class="pointer-events-none absolute top-6 left-4 sm:top-8 sm:left-8 text-terracotta/30 text-lg select-none">✦</div>
+      <div class="pointer-events-none absolute top-10 right-6 sm:top-14 sm:right-12 text-dusty-dark/30 text-sm select-none">✦</div>
+      <div class="pointer-events-none absolute bottom-10 left-8 sm:left-16 text-dusty/35 text-xs select-none">✧</div>
+      <div class="pointer-events-none absolute bottom-8 right-6 sm:right-10 text-terracotta/30 text-base select-none">✧</div>
 
       <!-- Centered Monogram Logo -->
-      <div class="relative z-10 w-36 h-36 sm:w-44 sm:h-44 rounded-full flex items-center justify-center overflow-hidden">
+      <div class="relative z-10 w-28 h-28 sm:w-40 sm:h-40 rounded-full flex items-center justify-center overflow-hidden">
         <img
           src="Gemini_Generated_Image_661dac15fbf0c9f9.jpeg"
           alt="Pao &amp; Pau Monogram"
           class="w-full h-full object-contain mix-blend-multiply rounded-full"
           onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');"
         />
-        <div class="hidden font-serif-display text-5xl font-bold tracking-tight text-terracotta select-none">
+        <div class="hidden font-serif-display text-4xl sm:text-5xl font-bold tracking-tight text-terracotta select-none">
           P&amp;P
         </div>
       </div>
 
       <!-- Header Info Below Logo -->
-      <div class="relative z-10 w-full flex flex-col items-center text-center gap-3.5">
-        <div class="space-y-2">
-          <div class="flex flex-wrap items-center justify-center gap-3">
+      <div class="relative z-10 w-full flex flex-col items-center text-center gap-3">
+        <div class="space-y-1.5">
+          <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-3">
             <span class="px-2 py-0.5 text-[11px] font-bold tracking-widest uppercase text-terracotta-dark">
               January 22, 2028
             </span>
-            <span id="sync-badge" class="inline-flex items-center gap-1.5 px-2 py-0.5 text-[11px] font-semibold text-dusty-dark">
+            <span id="sync-badge" class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-semibold text-dusty-dark">
               <span id="sync-dot" class="w-2 h-2 rounded-full bg-dusty"></span>
               <span id="sync-text">Connecting...</span>
             </span>
@@ -138,26 +147,26 @@
           <h1 class="font-serif-display text-4xl sm:text-5xl font-bold tracking-tight bg-gradient-to-r from-terracotta-dark via-terracotta to-dusty-dark bg-clip-text text-transparent drop-shadow-sm">
             Pao &amp; Pau
           </h1>
-          <p class="text-[11px] sm:text-xs font-semibold uppercase tracking-[0.28em] text-charcoal-muted">
+          <p class="text-[10px] sm:text-xs font-semibold uppercase tracking-[0.26em] text-charcoal-muted">
             Wedding Progress Hub
           </p>
 
           <div class="flex items-center justify-center gap-3 pt-0.5">
-            <span class="h-px w-12 bg-gradient-to-r from-transparent to-terracotta/40"></span>
+            <span class="h-px w-10 sm:w-12 bg-gradient-to-r from-transparent to-terracotta/40"></span>
             <span class="text-terracotta text-xs">♥</span>
-            <span class="h-px w-12 bg-gradient-to-l from-transparent to-dusty/50"></span>
+            <span class="h-px w-10 sm:w-12 bg-gradient-to-l from-transparent to-dusty/50"></span>
           </div>
         </div>
 
         <!-- Countdown & Actions -->
-        <div class="flex flex-col sm:flex-row items-center justify-center gap-4 pt-1">
-          <div class="flex items-center gap-5 px-4 py-1.5">
-            <div class="text-center min-w-[3.5rem]">
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-5 pt-1">
+          <div class="flex items-center gap-5 px-4 py-1">
+            <div class="text-center min-w-[3.25rem]">
               <div id="countdown-months" class="font-serif-display text-3xl font-bold text-terracotta leading-none">0</div>
               <div class="text-[10px] font-bold uppercase tracking-widest text-charcoal-muted mt-1">Months</div>
             </div>
             <div class="h-8 w-px bg-gradient-to-b from-terracotta/30 via-cream-border to-dusty/30"></div>
-            <div class="text-center min-w-[3.5rem]">
+            <div class="text-center min-w-[3.25rem]">
               <div id="countdown-days" class="font-serif-display text-3xl font-bold text-dusty-dark leading-none">0</div>
               <div class="text-[10px] font-bold uppercase tracking-widest text-charcoal-muted mt-1">Days Left</div>
             </div>
@@ -178,11 +187,11 @@
       </div>
     </header>
 
-    <!-- Overall Progress Card -->
-    <section class="px-2 sm:px-4 py-2 space-y-2.5">
+    <!-- Borderless Overall Progress Section -->
+    <section class="px-1 sm:px-4 py-1 space-y-2.5">
       <div class="flex flex-wrap items-center justify-between gap-2">
-        <div class="flex items-center gap-2.5">
-          <span class="text-xs font-bold uppercase tracking-widest text-charcoal-muted">Overall Checklist Progress</span>
+        <div class="flex items-center gap-2">
+          <span class="text-[11px] sm:text-xs font-bold uppercase tracking-widest text-charcoal-muted">Overall Checklist Progress</span>
           <span id="progress-label" class="px-2.5 py-0.5 rounded-full bg-white/70 backdrop-blur-sm text-xs font-bold text-charcoal border border-white">0 of 0</span>
         </div>
         <span id="progress-pct" class="font-serif-display text-2xl font-bold text-terracotta leading-none">0%</span>
@@ -192,13 +201,15 @@
       </div>
     </section>
 
-    <!-- Primary Page Tabs -->
-    <nav id="primary-tabs-nav" class="no-print flex flex-wrap items-center justify-center gap-2 sm:gap-2.5 bg-white/55 backdrop-blur-md p-2 rounded-full border border-white/80 shadow-sm w-fit mx-auto">
-      <button type="button" data-page-tab="schedule" class="page-tab-btn px-5 py-2.5 rounded-full text-sm font-semibold bg-gradient-to-r from-terracotta to-dusty text-cream-light shadow-md shadow-terracotta/25 transition-all duration-200 whitespace-nowrap">
-        Schedule Tracker
-      </button>
-      <span id="sheet-tabs-slot" class="contents"></span>
-    </nav>
+    <!-- Primary Page Tabs (horizontally scrollable on mobile) -->
+    <div class="no-print w-full overflow-x-auto no-scrollbar pb-1">
+      <nav id="primary-tabs-nav" class="flex items-center justify-center gap-1.5 sm:gap-2 bg-white/55 backdrop-blur-md p-1.5 sm:p-2 rounded-full border border-white/80 shadow-sm w-max mx-auto">
+        <button type="button" data-page-tab="schedule" class="page-tab-btn px-4 sm:px-5 py-2 sm:py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-gradient-to-r from-terracotta to-dusty text-cream-light shadow-md shadow-terracotta/25 transition-all duration-200 whitespace-nowrap">
+          Schedule Tracker
+        </button>
+        <span id="sheet-tabs-slot" class="contents"></span>
+      </nav>
+    </div>
 
     <!-- TAB 1: Schedule Tracker -->
     <main id="page-schedule" class="space-y-4">
@@ -208,25 +219,25 @@
           <button type="button" data-filter="incomplete" class="filter-btn inline-flex items-center justify-center px-4 py-1.5 rounded-full text-xs font-semibold leading-none text-charcoal-muted hover:text-charcoal hover:bg-white/60 transition-all">Incomplete</button>
           <button type="button" data-filter="completed" class="filter-btn inline-flex items-center justify-center px-4 py-1.5 rounded-full text-xs font-semibold leading-none text-charcoal-muted hover:text-charcoal hover:bg-white/60 transition-all">Completed</button>
         </div>
-        <p class="text-xs text-charcoal-muted text-center">Changes sync automatically via Supabase Realtime &amp; LocalStorage.</p>
+        <p class="text-[11px] sm:text-xs text-charcoal-muted text-center">Changes sync automatically via Supabase Realtime &amp; LocalStorage.</p>
       </div>
       <div id="sections-container" class="space-y-5"></div>
     </main>
 
-    <!-- SHEET TABS: Rendered as native HTML cards & tables (one tab per sheet) -->
-    <section id="page-sheets" class="hidden px-2 sm:px-4 py-2 space-y-4">
-      <div class="flex flex-wrap items-start justify-between gap-4">
+    <!-- SHEET TABS: Rendered as native HTML cards & tables -->
+    <section id="page-sheets" class="hidden px-1 sm:px-4 py-2 space-y-4">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4">
         <div>
           <span class="text-[11px] font-bold uppercase tracking-wider text-dusty-dark">HTML Sheet View</span>
           <h2 id="active-sheet-title" class="font-serif-display text-2xl sm:text-3xl font-bold text-terracotta">Sheet</h2>
           <p id="active-sheet-meta" class="text-xs text-charcoal-muted mt-0.5"></p>
         </div>
-        <form id="add-sheet-row-form" class="flex flex-wrap items-center gap-2">
-          <input id="new-row-col1" type="text" required placeholder="Col 1" class="px-3 py-1.5 text-xs rounded-full border border-white/80 bg-white/60 backdrop-blur-sm focus:outline-none focus:bg-white/85 focus:border-terracotta" />
-          <input id="new-row-col2" type="text" placeholder="Col 2" class="px-3 py-1.5 text-xs rounded-full border border-white/80 bg-white/60 backdrop-blur-sm focus:outline-none focus:bg-white/85 focus:border-terracotta" />
-          <input id="new-row-col3" type="text" placeholder="Col 3" class="px-3 py-1.5 text-xs rounded-full border border-white/80 bg-white/60 backdrop-blur-sm focus:outline-none focus:bg-white/85 focus:border-terracotta" />
-          <input id="new-row-col4" type="text" placeholder="Col 4" class="px-3 py-1.5 text-xs rounded-full border border-white/80 bg-white/60 backdrop-blur-sm focus:outline-none focus:bg-white/85 focus:border-terracotta" />
-          <button type="submit" class="px-4 py-1.5 text-xs font-semibold rounded-full bg-gradient-to-r from-terracotta to-dusty text-cream-light shadow-sm hover:opacity-95 transition-opacity">
+        <form id="add-sheet-row-form" class="grid grid-cols-1 sm:grid-cols-2 lg:flex lg:flex-wrap items-center gap-2 w-full lg:w-auto">
+          <input id="new-row-col1" type="text" required placeholder="Col 1" class="w-full lg:w-36 px-3.5 py-2 text-xs rounded-full border border-white/80 bg-white/60 backdrop-blur-sm focus:outline-none focus:bg-white/85 focus:border-terracotta" />
+          <input id="new-row-col2" type="text" placeholder="Col 2" class="w-full lg:w-32 px-3.5 py-2 text-xs rounded-full border border-white/80 bg-white/60 backdrop-blur-sm focus:outline-none focus:bg-white/85 focus:border-terracotta" />
+          <input id="new-row-col3" type="text" placeholder="Col 3" class="w-full lg:w-32 px-3.5 py-2 text-xs rounded-full border border-white/80 bg-white/60 backdrop-blur-sm focus:outline-none focus:bg-white/85 focus:border-terracotta" />
+          <input id="new-row-col4" type="text" placeholder="Col 4" class="w-full lg:w-32 px-3.5 py-2 text-xs rounded-full border border-white/80 bg-white/60 backdrop-blur-sm focus:outline-none focus:bg-white/85 focus:border-terracotta" />
+          <button type="submit" class="sm:col-span-2 lg:col-span-1 px-4 py-2 text-xs font-semibold rounded-full bg-gradient-to-r from-terracotta to-dusty text-cream-light shadow-sm hover:opacity-95 transition-opacity">
             + Add Row
           </button>
         </form>
@@ -236,17 +247,17 @@
   </div>
 
   <!-- Reset Confirmation Modal -->
-  <div id="reset-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-charcoal/50 p-4">
-    <div class="bg-white rounded-2xl border border-cream-border max-w-md w-full p-6 shadow-xl">
+  <div id="reset-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-charcoal/50 p-4 backdrop-blur-sm">
+    <div class="bg-white/95 rounded-3xl border border-cream-border max-w-md w-full p-6 shadow-xl">
       <h3 class="font-serif-display text-2xl font-bold text-terracotta">Reset Checklist &amp; Sheets?</h3>
       <p class="mt-2 text-sm text-charcoal-muted">
         This restores default tasks, notes, and workbook rows across LocalStorage and Supabase.
       </p>
       <div class="mt-6 flex items-center justify-end gap-2.5">
-        <button type="button" id="cancel-reset" class="px-4 py-2 text-sm font-semibold rounded-xl border border-cream-border bg-white text-charcoal hover:bg-cream transition-colors">
+        <button type="button" id="cancel-reset" class="px-4 py-2 text-sm font-semibold rounded-full border border-cream-border bg-white text-charcoal hover:bg-cream transition-colors">
           Cancel
         </button>
-        <button type="button" id="confirm-reset" class="px-4 py-2 text-sm font-semibold rounded-xl bg-terracotta text-cream-light hover:bg-terracotta-dark transition-colors">
+        <button type="button" id="confirm-reset" class="px-4 py-2 text-sm font-semibold rounded-full bg-gradient-to-r from-terracotta to-terracotta-dark text-cream-light hover:opacity-95 transition-opacity">
           Yes, Reset All
         </button>
       </div>
@@ -254,17 +265,17 @@
   </div>
 
   <!-- Toast Notification -->
-  <div id="toast" class="no-print fixed bottom-6 left-1/2 -translate-x-1/2 z-50 px-4 py-2.5 rounded-xl bg-charcoal text-cream-light text-xs sm:text-sm font-semibold shadow-lg opacity-0 pointer-events-none transition-all duration-300 translate-y-2">
+  <div id="toast" class="no-print fixed bottom-6 left-1/2 -translate-x-1/2 z-50 px-4 py-2.5 rounded-full bg-charcoal text-cream-light text-xs sm:text-sm font-semibold shadow-lg opacity-0 pointer-events-none transition-all duration-300 translate-y-2 whitespace-nowrap">
     Link copied to clipboard!
   </div>
 
+  <!-- Application Script with Supabase Realtime + Polling Fallback -->
   <script type="module">
     import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
 
     const WEDDING_DATE = new Date('2028-01-22T00:00:00');
     const LOCAL_STORAGE_KEY = 'pao_pau_wedding_hub_2028_v1';
 
-    // Replace with your Supabase Project URL & publishable/anon key for live 2-device sync.
     const SUPABASE_CONFIG = {
       url: "https://qemdbuttumchbodulfct.supabase.co",
       anonKey: "sb_publishable_yTtzaTD894HhgCEPUvCW9Q_R2PmmXJ3",
@@ -273,13 +284,13 @@
     };
 
     const ICONS = {
-      calendar: `<svg class="w-9 h-9 text-cream-light" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>`,
-      dress: `<svg class="w-9 h-9 text-cream-light" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path d="M9 3l1.5 4h3L15 3"/><path d="M9 11l-4.5 9.5a1 1 0 00.9 1.5h13.2a1 1 0 00.9-1.5L15 11"/></svg>`,
-      bouquet: `<svg class="w-9 h-9 text-cream-light" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><circle cx="12" cy="7" r="3"/><path d="M9 14l3 8 3-8"/></svg>`,
-      cake: `<svg class="w-9 h-9 text-cream-light" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path d="M4 20h16v-4a2 2 0 00-2-2H6a2 2 0 00-2 2v4z"/><path d="M12 4.5V3"/></svg>`,
-      rings: `<svg class="w-9 h-9 text-cream-light" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><circle cx="9" cy="13.5" r="5"/><circle cx="15" cy="13.5" r="5"/></svg>`,
-      heart: `<svg class="w-9 h-9 text-cream-light" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path d="M12 20.5S4 15.2 4 9.2A4.7 4.7 0 0112 6a4.7 4.7 0 018 3.2c0 6-8 11.3-8 11.3z"/></svg>`,
-      chapel: `<svg class="w-9 h-9 text-cream-light" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path d="M12 2v4M4 21h16V12l-8-6-8 6v9z"/></svg>`,
+      calendar: `<svg class="w-8 h-8 sm:w-9 sm:h-9 text-cream-light" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>`,
+      dress: `<svg class="w-8 h-8 sm:w-9 sm:h-9 text-cream-light" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path d="M9 3l1.5 4h3L15 3"/><path d="M9 11l-4.5 9.5a1 1 0 00.9 1.5h13.2a1 1 0 00.9-1.5L15 11"/></svg>`,
+      bouquet: `<svg class="w-8 h-8 sm:w-9 sm:h-9 text-cream-light" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><circle cx="12" cy="7" r="3"/><path d="M9 14l3 8 3-8"/></svg>`,
+      cake: `<svg class="w-8 h-8 sm:w-9 sm:h-9 text-cream-light" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path d="M4 20h16v-4a2 2 0 00-2-2H6a2 2 0 00-2 2v4z"/><path d="M12 4.5V3"/></svg>`,
+      rings: `<svg class="w-8 h-8 sm:w-9 sm:h-9 text-cream-light" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><circle cx="9" cy="13.5" r="5"/><circle cx="15" cy="13.5" r="5"/></svg>`,
+      heart: `<svg class="w-8 h-8 sm:w-9 sm:h-9 text-cream-light" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path d="M12 20.5S4 15.2 4 9.2A4.7 4.7 0 0112 6a4.7 4.7 0 018 3.2c0 6-8 11.3-8 11.3z"/></svg>`,
+      chapel: `<svg class="w-8 h-8 sm:w-9 sm:h-9 text-cream-light" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path d="M12 2v4M4 21h16V12l-8-6-8 6v9z"/></svg>`,
     };
 
     const DEFAULT_SECTIONS = [
@@ -294,7 +305,7 @@
           { id: 't2', text: 'Choose your ideal wedding date', done: true, completedDate: 'January 22, 2028' },
           { id: 't3', text: 'Tour and compare venues', done: false, completedDate: '' },
           { id: 't4', text: 'Create a guest list (estimate ~40 guests or adjust)', done: false, completedDate: '' },
-          { id: 't5', text: 'Decide on your wedding style & colors (terracotta, dusty blue, black)', done: false, completedDate: '' },
+          { id: 't5', text: 'Decide on your wedding style & colors (Lover pastels / pink & blue)', done: false, completedDate: '' },
         ],
         notes: '',
       },
@@ -432,20 +443,20 @@
       text.textContent = label;
       dot.classList.remove('animate-pulse', 'bg-emerald-500', 'bg-terracotta', 'bg-dusty');
       badge.classList.remove(
-        'bg-emerald-50', 'text-emerald-700', 'border-emerald-200',
-        'bg-terracotta-soft', 'text-terracotta-dark', 'border-terracotta/25',
-        'bg-dusty-soft', 'text-dusty-dark', 'border-dusty/20'
+        'text-emerald-700',
+        'text-terracotta-dark',
+        'text-dusty-dark'
       );
 
       if (status === 'live') {
         dot.classList.add('bg-emerald-500');
-        badge.classList.add('bg-emerald-50', 'text-emerald-700', 'border-emerald-200');
+        badge.classList.add('text-emerald-700');
       } else if (status === 'saving') {
         dot.classList.add('bg-terracotta', 'animate-pulse');
-        badge.classList.add('bg-terracotta-soft', 'text-terracotta-dark', 'border-terracotta/25');
+        badge.classList.add('text-terracotta-dark');
       } else {
         dot.classList.add('bg-dusty');
-        badge.classList.add('bg-dusty-soft', 'text-dusty-dark', 'border-dusty/20');
+        badge.classList.add('text-dusty-dark');
       }
     }
 
@@ -695,9 +706,9 @@
             </div>
             <div class="md:col-span-9 p-4 sm:p-6 flex flex-col justify-between gap-3">
               <div>${itemsHtml}</div>
-              <form class="add-task-form flex gap-2" data-section-id="${escapeHtml(section.id)}">
+              <form class="add-task-form flex flex-col sm:flex-row gap-2" data-section-id="${escapeHtml(section.id)}">
                 <input type="text" placeholder="Add a custom task..." class="flex-1 px-4 py-2 text-sm rounded-full border border-white/80 bg-white/60 backdrop-blur-sm focus:outline-none focus:bg-white/85 focus:border-terracotta" />
-                <button type="submit" class="px-4 py-2 text-xs font-semibold rounded-full bg-white/70 text-terracotta-dark border border-white hover:bg-gradient-to-r hover:from-terracotta hover:to-dusty hover:text-cream-light transition-all">+ Add</button>
+                <button type="submit" class="px-4 py-2 text-xs font-semibold rounded-full bg-white/70 text-terracotta-dark border border-white hover:bg-gradient-to-r hover:from-terracotta hover:to-dusty hover:text-cream-light transition-all whitespace-nowrap">+ Add</button>
               </form>
               <div class="space-y-1">
                 <label class="block text-[10px] font-bold tracking-wider uppercase text-charcoal-muted">Notes</label>
@@ -721,7 +732,7 @@
         const tabKey = `sheet-${idx}`;
         const active = activePageTab === tabKey;
         return `
-          <button type="button" data-page-tab="${tabKey}" class="page-tab-btn px-5 py-2.5 rounded-full text-sm font-semibold transition-all duration-200 whitespace-nowrap ${
+          <button type="button" data-page-tab="${tabKey}" class="page-tab-btn px-4 sm:px-5 py-2 sm:py-2.5 rounded-full text-xs sm:text-sm font-semibold transition-all duration-200 whitespace-nowrap ${
             active
               ? 'bg-gradient-to-r from-terracotta to-dusty text-cream-light shadow-md shadow-terracotta/25'
               : 'text-charcoal-muted hover:text-charcoal hover:bg-white/70'
@@ -740,7 +751,6 @@
       if (titleEl) titleEl.textContent = current.name;
       if (metaEl) metaEl.textContent = `${current.rows.length} rows • Click any cell to edit & sync live`;
 
-      // Update add-row placeholders to match the active sheet's columns
       current.headers.forEach((h, i) => {
         const input = document.getElementById(`new-row-col${i + 1}`);
         if (input) {
@@ -754,25 +764,25 @@
       }
 
       const thead = current.headers
-        .map((h) => `<th class="px-4 py-3 text-left text-[11px] font-bold uppercase tracking-wider text-charcoal-muted border-b border-cream-border">${escapeHtml(h)}</th>`)
+        .map((h) => `<th class="px-4 py-3 text-left text-[11px] font-bold uppercase tracking-wider text-charcoal-muted border-b border-white/70">${escapeHtml(h)}</th>`)
         .join('');
 
       const tbody = current.rows.length
         ? current.rows.map((row, rIdx) => `
-            <tr class="border-b border-cream-border/70 last:border-b-0 hover:bg-cream-light/70 transition-colors">
+            <tr class="border-b border-white/60 last:border-b-0 hover:bg-white/40 transition-colors">
               ${current.headers.map((_, cIdx) => `
-                <td class="px-4 py-2.5 text-xs sm:text-sm text-charcoal">
+                <td class="px-3 sm:px-4 py-2 text-xs sm:text-sm text-charcoal">
                   <input
                     type="text"
                     value="${escapeHtml(row[cIdx] ?? '')}"
                     data-sheet-row="${rIdx}"
                     data-sheet-col="${cIdx}"
-                    class="sheet-cell-input w-full bg-transparent rounded-lg px-2 py-1 border border-transparent hover:border-cream-border focus:bg-white focus:border-terracotta focus:outline-none"
+                    class="sheet-cell-input w-full bg-transparent rounded-lg px-2 py-1 border border-transparent hover:border-white focus:bg-white/90 focus:border-terracotta focus:outline-none"
                   />
                 </td>
               `).join('')}
-              <td class="px-3 py-2.5 text-right whitespace-nowrap">
-                <button type="button" data-delete-row="${rIdx}" class="delete-sheet-row px-2.5 py-1 rounded-lg text-xs font-semibold text-terracotta-dark hover:bg-terracotta-soft transition-colors">
+              <td class="px-3 py-2 text-right whitespace-nowrap">
+                <button type="button" data-delete-row="${rIdx}" class="delete-sheet-row px-2.5 py-1 rounded-full text-xs font-semibold text-terracotta-dark hover:bg-terracotta-soft transition-colors">
                   Remove
                 </button>
               </td>
@@ -782,7 +792,7 @@
 
       view.innerHTML = `
         <div class="overflow-x-auto rounded-3xl border border-white/70 bg-white/45 backdrop-blur-md shadow-sm">
-          <table class="w-full border-collapse">
+          <table class="w-full min-w-[600px] border-collapse">
             <thead class="bg-white/50"><tr>${thead}<th class="px-3 py-3 text-right text-[11px] font-bold uppercase tracking-wider text-charcoal-muted border-b border-white/70">Action</th></tr></thead>
             <tbody>${tbody}</tbody>
           </table>
@@ -888,13 +898,6 @@
         }
       });
 
-      document.getElementById('excel-tabs-bar')?.addEventListener('click', (e) => {
-        const btn = e.target.closest('.excel-tab-btn');
-        if (!btn) return;
-        activeExcelTab = Number(btn.dataset.excelTab) || 0;
-        renderExcelTabs();
-      });
-
       document.getElementById('excel-sheet-view')?.addEventListener('click', (e) => {
         const btn = e.target.closest('.delete-sheet-row');
         if (!btn) return;
@@ -939,6 +942,13 @@
       document.getElementById('share-link-btn')?.addEventListener('click', () => {
         if (navigator.clipboard?.writeText) {
           navigator.clipboard.writeText(window.location.href).catch(() => {});
+        } else {
+          const temp = document.createElement('input');
+          temp.value = window.location.href;
+          document.body.appendChild(temp);
+          temp.select();
+          document.execCommand('copy');
+          document.body.removeChild(temp);
         }
         showToast('Checklist link copied!');
       });
