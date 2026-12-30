@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Pao &amp; Pau — 2028 Wedding Progress Hub</title>
   <!-- Favicon & Apple Touch Icon -->
-  <link rel="icon" type="image/jpeg" href="Logo.png" />
-  <link rel="apple-touch-icon" href="Logo.png" />
+  <link rel="icon" type="image/jpeg" href="Gemini_Generated_Image_661dac15fbf0c9f9.jpeg" />
+  <link rel="apple-touch-icon" href="Gemini_Generated_Image_661dac15fbf0c9f9.jpeg" />
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
   <!-- Google Fonts -->
@@ -118,7 +118,7 @@
       <!-- Centered Monogram Logo -->
       <div class="relative z-10 w-28 h-28 sm:w-40 sm:h-40 rounded-full flex items-center justify-center overflow-hidden">
         <img
-          src="Logo.png"
+          src="Gemini_Generated_Image_661dac15fbf0c9f9.jpeg"
           alt="Pao &amp; Pau Monogram"
           class="w-full h-full object-contain mix-blend-multiply rounded-full"
           onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');"
@@ -155,6 +155,34 @@
             <span class="h-px w-10 sm:w-12 bg-gradient-to-r from-transparent to-terracotta/40"></span>
             <span class="text-terracotta text-xs">♥</span>
             <span class="h-px w-10 sm:w-12 bg-gradient-to-l from-transparent to-dusty/50"></span>
+          </div>
+        </div>
+
+        <!-- Wedding Details Summary Card -->
+        <div class="w-full max-w-4xl mt-1 bg-white/60 backdrop-blur-md rounded-3xl border border-white/80 shadow-sm px-4 py-4 sm:px-6 sm:py-5">
+          <div class="mb-3 pb-2.5 border-b border-cream-border/80">
+            <span class="block text-[10px] font-bold uppercase tracking-[0.2em] text-dusty-dark">Bride and Groom</span>
+            <p class="font-serif-display text-xl sm:text-2xl font-bold text-charcoal leading-snug mt-0.5">
+              Pauline Mae L. Naranjo &amp; Juan Paolo O. Enolva
+            </p>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 text-center">
+            <div class="px-2">
+              <span class="block text-[10px] font-bold uppercase tracking-widest text-terracotta-dark">Wedding Date</span>
+              <span class="block text-sm font-semibold text-charcoal mt-0.5">January 22, 2028</span>
+            </div>
+            <div class="px-2">
+              <span class="block text-[10px] font-bold uppercase tracking-widest text-terracotta-dark">Wedding Time</span>
+              <span class="block text-sm font-semibold text-charcoal mt-0.5">15:00</span>
+            </div>
+            <div class="px-2">
+              <span class="block text-[10px] font-bold uppercase tracking-widest text-dusty-dark">Church</span>
+              <span class="block text-sm font-semibold text-charcoal mt-0.5">San Antonio de Padua Chapel</span>
+            </div>
+            <div class="px-2">
+              <span class="block text-[10px] font-bold uppercase tracking-widest text-dusty-dark">Reception Venue</span>
+              <span class="block text-sm font-semibold text-charcoal mt-0.5">Alta D' Tagaytay</span>
+            </div>
           </div>
         </div>
 
@@ -219,31 +247,66 @@
           <button type="button" data-filter="incomplete" class="filter-btn inline-flex items-center justify-center px-4 py-1.5 rounded-full text-xs font-semibold leading-none text-charcoal-muted hover:text-charcoal hover:bg-white/60 transition-all">Incomplete</button>
           <button type="button" data-filter="completed" class="filter-btn inline-flex items-center justify-center px-4 py-1.5 rounded-full text-xs font-semibold leading-none text-charcoal-muted hover:text-charcoal hover:bg-white/60 transition-all">Completed</button>
         </div>
-        <p class="text-[11px] sm:text-xs text-charcoal-muted text-center">Changes sync automatically via Supabase Realtime &amp; LocalStorage.</p>
       </div>
       <div id="sections-container" class="space-y-5"></div>
     </main>
 
     <!-- SHEET TABS: Rendered as native HTML cards & tables -->
     <section id="page-sheets" class="hidden px-1 sm:px-4 py-2 space-y-4">
-      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
         <div>
-          <span class="text-[11px] font-bold uppercase tracking-wider text-dusty-dark">HTML Sheet View</span>
           <h2 id="active-sheet-title" class="font-serif-display text-2xl sm:text-3xl font-bold text-terracotta">Sheet</h2>
           <p id="active-sheet-meta" class="text-xs text-charcoal-muted mt-0.5"></p>
         </div>
-        <form id="add-sheet-row-form" class="grid grid-cols-1 sm:grid-cols-2 lg:flex lg:flex-wrap items-center gap-2 w-full lg:w-auto">
-          <input id="new-row-col1" type="text" required placeholder="Col 1" class="w-full lg:w-36 px-3.5 py-2 text-xs rounded-full border border-white/80 bg-white/60 backdrop-blur-sm focus:outline-none focus:bg-white/85 focus:border-terracotta" />
-          <input id="new-row-col2" type="text" placeholder="Col 2" class="w-full lg:w-32 px-3.5 py-2 text-xs rounded-full border border-white/80 bg-white/60 backdrop-blur-sm focus:outline-none focus:bg-white/85 focus:border-terracotta" />
-          <input id="new-row-col3" type="text" placeholder="Col 3" class="w-full lg:w-32 px-3.5 py-2 text-xs rounded-full border border-white/80 bg-white/60 backdrop-blur-sm focus:outline-none focus:bg-white/85 focus:border-terracotta" />
-          <input id="new-row-col4" type="text" placeholder="Col 4" class="w-full lg:w-32 px-3.5 py-2 text-xs rounded-full border border-white/80 bg-white/60 backdrop-blur-sm focus:outline-none focus:bg-white/85 focus:border-terracotta" />
-          <button type="submit" class="sm:col-span-2 lg:col-span-1 px-4 py-2 text-xs font-semibold rounded-full bg-gradient-to-r from-terracotta to-dusty text-cream-light shadow-sm hover:opacity-95 transition-opacity">
-            + Add Row
-          </button>
-        </form>
+        <button
+          type="button"
+          id="open-add-row-modal-btn"
+          class="self-start sm:self-auto px-5 py-2.5 text-xs sm:text-sm font-semibold rounded-full bg-gradient-to-r from-terracotta to-dusty text-cream-light shadow-md shadow-terracotta/25 hover:opacity-95 transition-opacity whitespace-nowrap"
+        >
+          + Add Row
+        </button>
       </div>
       <div id="excel-sheet-view" class="space-y-3"></div>
     </section>
+  </div>
+
+  <!-- Add Row Modal -->
+  <div id="add-row-modal" class="no-print fixed inset-0 z-50 hidden items-center justify-center bg-charcoal/50 p-4 backdrop-blur-sm">
+    <div class="bg-white/95 rounded-3xl border border-cream-border max-w-lg w-full p-6 shadow-xl">
+      <div class="flex items-start justify-between gap-3">
+        <div>
+          <span class="text-[10px] font-bold uppercase tracking-widest text-dusty-dark">New Entry</span>
+          <h3 id="add-row-modal-title" class="font-serif-display text-2xl font-bold text-terracotta">Add Row</h3>
+        </div>
+        <button
+          type="button"
+          id="close-add-row-modal"
+          class="w-8 h-8 rounded-full flex items-center justify-center text-charcoal-muted hover:bg-cream hover:text-charcoal transition-colors"
+          aria-label="Close modal"
+        >
+          ✕
+        </button>
+      </div>
+      <form id="add-sheet-row-form" class="mt-4 space-y-3">
+        <div id="add-row-fields" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
+        <div class="mt-6 pt-2 flex items-center justify-end gap-2.5">
+          <button
+            type="button"
+            id="cancel-add-row"
+            class="px-4 py-2 text-sm font-semibold rounded-full border border-cream-border bg-white text-charcoal hover:bg-cream transition-colors"
+          >
+            Cancel
+          </button>
+          <button
+            type="submit"
+            id="add-row-submit-btn"
+            class="px-5 py-2 text-sm font-semibold rounded-full bg-gradient-to-r from-terracotta to-dusty text-cream-light shadow-sm hover:opacity-95 transition-opacity"
+          >
+            + Add to Table
+          </button>
+        </div>
+      </form>
+    </div>
   </div>
 
   <!-- Reset Confirmation Modal -->
@@ -274,7 +337,18 @@
     import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
 
     const WEDDING_DATE = new Date('2028-01-22T00:00:00');
-    const LOCAL_STORAGE_KEY = 'pao_pau_wedding_hub_2028_v1';
+    const LOCAL_STORAGE_KEY = 'pao_pau_wedding_hub_2028_v3';
+    const REQUIRED_SHEET_NAMES = ['Guest List', 'Vendors', 'Total Cost', 'Wedding 2028', 'Awesome Package', 'Additional Expenses', 'Payment'];
+
+    function hasAllWorkbookTabs(sheets) {
+      if (!Array.isArray(sheets)) return false;
+      const names = sheets.map((s) => s?.name);
+      return REQUIRED_SHEET_NAMES.every((req) =>
+        names.includes(req) ||
+        names.includes(req.toUpperCase()) ||
+        (req === 'Additional Expenses' && names.includes('AddL expense'))
+      );
+    }
 
     const SUPABASE_CONFIG = {
       url: "https://qemdbuttumchbodulfct.supabase.co",
@@ -284,21 +358,57 @@
     };
 
     const ICONS = {
-      calendar: `<svg class="w-8 h-8 sm:w-9 sm:h-9 text-cream-light" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>`,
-      dress: `<svg class="w-8 h-8 sm:w-9 sm:h-9 text-cream-light" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path d="M9 3l1.5 4h3L15 3"/><path d="M9 11l-4.5 9.5a1 1 0 00.9 1.5h13.2a1 1 0 00.9-1.5L15 11"/></svg>`,
-      bouquet: `<svg class="w-8 h-8 sm:w-9 sm:h-9 text-cream-light" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><circle cx="12" cy="7" r="3"/><path d="M9 14l3 8 3-8"/></svg>`,
-      cake: `<svg class="w-8 h-8 sm:w-9 sm:h-9 text-cream-light" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path d="M4 20h16v-4a2 2 0 00-2-2H6a2 2 0 00-2 2v4z"/><path d="M12 4.5V3"/></svg>`,
-      rings: `<svg class="w-8 h-8 sm:w-9 sm:h-9 text-cream-light" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><circle cx="9" cy="13.5" r="5"/><circle cx="15" cy="13.5" r="5"/></svg>`,
-      heart: `<svg class="w-8 h-8 sm:w-9 sm:h-9 text-cream-light" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path d="M12 20.5S4 15.2 4 9.2A4.7 4.7 0 0112 6a4.7 4.7 0 018 3.2c0 6-8 11.3-8 11.3z"/></svg>`,
-      chapel: `<svg class="w-8 h-8 sm:w-9 sm:h-9 text-cream-light" fill="none" stroke="currentColor" stroke-width="1.6" viewBox="0 0 24 24"><path d="M12 2v4M4 21h16V12l-8-6-8 6v9z"/></svg>`,
+      calendar: `<svg class="w-7 h-7 sm:w-8 sm:h-8 text-cream-light" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+        <rect x="3" y="4" width="18" height="17" rx="3.5" fill="currentColor" fill-opacity="0.14"/>
+        <path d="M8 2.5v3M16 2.5v3M3 9.5h18"/>
+        <path d="M12 17.5s-3-1.85-3-3.75a1.75 1.75 0 013-1.2 1.75 1.75 0 013 1.2c0 1.9-3 3.75-3 3.75z" fill="currentColor" fill-opacity="0.35"/>
+      </svg>`,
+      dress: `<svg class="w-7 h-7 sm:w-8 sm:h-8 text-cream-light" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+        <path d="M9.5 3.5l1.2 3.5h2.6l1.2-3.5"/>
+        <path d="M10.7 7L9 10.5l-4.5 8.8a1.2 1.2 0 001.07 1.7h12.86a1.2 1.2 0 001.07-1.7L15 10.5 13.3 7z" fill="currentColor" fill-opacity="0.16"/>
+        <path d="M9 10.5h6"/>
+        <path d="M12 10.5v10.5" stroke-dasharray="1.5 2"/>
+      </svg>`,
+      bouquet: `<svg class="w-7 h-7 sm:w-8 sm:h-8 text-cream-light" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+        <circle cx="12" cy="6.5" r="2.5" fill="currentColor" fill-opacity="0.22"/>
+        <circle cx="8" cy="8.5" r="2.2" fill="currentColor" fill-opacity="0.16"/>
+        <circle cx="16" cy="8.5" r="2.2" fill="currentColor" fill-opacity="0.16"/>
+        <path d="M7.5 11.5L12 21l4.5-9.5"/>
+        <path d="M9.5 15.5h5"/>
+        <path d="M12 11.5V21"/>
+      </svg>`,
+      cake: `<svg class="w-7 h-7 sm:w-8 sm:h-8 text-cream-light" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+        <rect x="4" y="14" width="16" height="6" rx="2" fill="currentColor" fill-opacity="0.16"/>
+        <rect x="6.5" y="9" width="11" height="5" rx="1.5" fill="currentColor" fill-opacity="0.22"/>
+        <path d="M12 9V6.5"/>
+        <path d="M12 3.5c1.1 1 1.5 1.8 1.5 2.4a1.5 1.5 0 01-3 0c0-.6.4-1.4 1.5-2.4z" fill="currentColor" fill-opacity="0.4"/>
+        <path d="M6.5 14.5c1.4 1 2.8 0 4.2 1s2.8 0 4.2 1 2.1-.3 2.6-.7"/>
+      </svg>`,
+      rings: `<svg class="w-7 h-7 sm:w-8 sm:h-8 text-cream-light" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+        <circle cx="9.5" cy="14" r="5" fill="currentColor" fill-opacity="0.12"/>
+        <circle cx="14.5" cy="14" r="5" fill="currentColor" fill-opacity="0.12"/>
+        <path d="M12 4.5l1.8 2L12 8.5l-1.8-2 1.8-2z" fill="currentColor" fill-opacity="0.35"/>
+        <path d="M12 2.2v1M8.2 5l-.8-.8M15.8 5l.8-.8"/>
+      </svg>`,
+      heart: `<svg class="w-7 h-7 sm:w-8 sm:h-8 text-cream-light" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+        <path d="M12 20.5S4 15.2 4 9.2A4.7 4.7 0 0112 6a4.7 4.7 0 018 3.2c0 6-8 11.3-8 11.3z" fill="currentColor" fill-opacity="0.22"/>
+        <path d="M8.5 9.2a2.2 2.2 0 012.2-2" stroke-opacity="0.8"/>
+      </svg>`,
+      chapel: `<svg class="w-7 h-7 sm:w-8 sm:h-8 text-cream-light" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+        <path d="M12 2.5v3.5M10.2 4.2h3.6"/>
+        <path d="M4.5 21V12.5L12 6.5l7.5 6V21H4.5z" fill="currentColor" fill-opacity="0.14"/>
+        <path d="M9.5 21v-4.5a2.5 2.5 0 015 0V21" fill="currentColor" fill-opacity="0.24"/>
+        <circle cx="12" cy="11.2" r="1.2" fill="currentColor" fill-opacity="0.35"/>
+        <path d="M2.5 21h19"/>
+      </svg>`,
     };
 
     const DEFAULT_SECTIONS = [
       {
-        id: '12-18-months',
-        title: '12–18 Months Before',
-        range: 'Jul 2026 – Jan 2027',
-        priority: 'IMMEDIATE PRIORITY',
+        id: '12-plus-months',
+        title: '12+ Months Before',
+        range: 'Jan 2026 – Jan 2027',
+        priority: 'FOUNDATION PHASE',
         icon: 'calendar',
         items: [
           { id: 't1', text: 'Set your total budget (target goal)', done: false, completedDate: '' },
@@ -340,32 +450,132 @@
 
     const DEFAULT_EXCEL_SHEETS = [
       {
-        name: 'Budget & Expenses',
-        headers: ['Category', 'Estimated (PHP)', 'Paid (PHP)', 'Status'],
-        rows: [
-          ['Venue & Reception', '180000', '50000', 'Deposit Paid'],
-          ['Catering', '140000', '0', 'Pending'],
-          ['Photo & Video', '85000', '25000', 'Booked'],
-          ['Attire & Rings', '70000', '15000', 'In Progress'],
-        ],
-      },
-      {
         name: 'Guest List',
-        headers: ['Guest Name', 'Side', 'RSVP', 'Table'],
+        headers: ['NAME', 'PARTY / GROUP', 'RSVP STATUS', 'MEAL / TABLE', 'CONTACT', 'REMARKS'],
         rows: [
-          ['Family of Pao', 'Groom', 'Confirmed', 'VIP 1'],
-          ['Family of Pau', 'Bride', 'Confirmed', 'VIP 2'],
-          ['College Barkada', 'Mutual', 'Pending', 'Table 3'],
+          ['Sample Guest', 'Bride Side', 'Pending', 'TBD', '', ''],
         ],
       },
       {
         name: 'Vendors',
-        headers: ['Role', 'Vendor Name', 'Contact', 'Status'],
+        headers: ['CATEGORY', 'VENDOR NAME', 'PACKAGE / DETAILS', 'CONTACT', 'STATUS', 'REMARKS'],
         rows: [
-          ['Coordinator', 'TBD', '-', 'Shortlisting'],
-          ['Florist', 'TBD', '-', 'Researching'],
-          ['Host / DJ', 'TBD', '-', 'Researching'],
+          ['Venue & Catering', "Alta D' Tagaytay", 'Reception for 100 pax', '', 'Booked / Considering', ''],
+          ['Full Planning & Styling', 'Awesome Event', 'Awesome Package', '', 'Booked / Considering', ''],
+          ['Church', 'San Antonio de Padua Chapel', 'Ceremony at 3:00 PM', '', 'Pending', ''],
         ],
+      },
+      {
+        name: 'Total Cost',
+        headers: ['NO.', 'PARTICULARS', 'ESTIMATED COST', 'ACTUAL COST', 'STATUS', 'REMARKS'],
+        rows: [
+          ['1', "ALTA D' TAGAYTAY", '678,000.00', '', '', ''],
+          ['2', 'ADDITIONAL GUEST', '150,000.00', '', '', ''],
+          ['3', 'AWESOME EVENT', '667,000.00', '', '', ''],
+          ['4', 'ADDITIONAL EXPENSE', '33,000.00', '', '', ''],
+          ['', 'TOTAL:', '1,528,000.00', '0.0', '', ''],
+          ['', 'LESS: (DISCOUNTS, if any)', '', '', '', ''],
+          ['', 'TOTAL DEDUCTIONS', '0.0', '0.0', '', ''],
+          ['', 'GRAND TOTAL:', '1,528,000.00', '0.0', '', ''],
+        ],
+      },
+      {
+        name: 'Wedding 2028',
+        headers: ['NO.', 'PARTICULARS', "ALTA D' TAGAYTAY", 'AWESOME EVENT', 'REMARKS'],
+        rows: [
+          ['1', 'Reception - Catering for 100 pax', 'INCLUDED', 'WILL NOT AVAIL', ''],
+          ['2', 'Church Floral Arrangements', 'EXCLUDED', 'WILL AVAIL', 'Additional Weddings Fees payable to Ina ng Laging Saklolo'],
+          ['3', 'Reception Cake', 'INCLUDED', 'WILL AVAIL', 'Will still avail Awesome cake but can we only avail the cupcakes'],
+          ['4', 'Amenities and Set up', 'INCLUDED', 'WILL AVAIL', ''],
+          ['4.1', '4-hour - set-up reception venue', 'INCLUDED', 'WILL AVAIL', 'Earliest Ingress - 3 am (5k per hour for excess)'],
+          ['4.2', '4-hour - use of Function', 'INCLUDED', 'NOT INCLUDED', ''],
+          ['4.3', 'LED WALL (9 x 12 ft)', 'INCLUDED', 'WILL NOT AVAIL', ''],
+          ['4.4', 'Professional Lights and Sounds', 'INCLUDED', 'WILL AVAIL', 'Can we avail this but not the LED Wall kasi meron na sa'],
+          ['4.5', 'Table Numbers', 'INCLUDED', 'WILL NOT AVAIL', ''],
+          ['4.6', 'Menu Cards and Place cards for VIP', 'INCLUDED', 'WILL NOT AVAIL', ''],
+          ['4.7', 'VIP Tables and Guest Tables', 'INCLUDED', 'WILL AVAIL', 'For Awesome - Are we allowed to rent the curve table?'],
+          ['4.8', 'Tifanny or Banquet Chairs', 'INCLUDED', 'WILL AVAIL', ''],
+          ['4.9', 'Welcome Mirror Signage', 'INCLUDED', 'NOT INCLUDED', ''],
+          ['4.10', 'Reception Floral Arrangement', 'INCLUDED', 'WILL AVAIL', "We will avail the Styling of Awesome. Alta D' tagaytay will"],
+          ['4.11', 'Mobile Bar', 'INCLUDED', 'WILL NOT AVAIL', 'Due to corkage fee at Alta d Tagaytay'],
+          ['4.12', 'TRUSSES', 'NOT INCLUDED', 'WILL AVAIL', ''],
+          ['5', 'Complimentary', 'INCLUDED', 'WILL AVAIL', ''],
+          ['5.1', 'Souvenir Booth - Live Stamping (100 pax)', 'INCLUDED', 'WILL AVAIL', ''],
+          ['5.2', 'Wedding Host', 'INCLUDED', 'WILL AVAIL', ''],
+          ['5.3', '', 'INCLUDED', 'WILL AVAIL', ''],
+        ],
+      },
+      {
+        name: 'Awesome Package',
+        headers: ['NO.', 'PARTICULARS', 'STATUS', 'REMARKS', 'ESTIMATED COST', 'ACTUAL COST'],
+        rows: [
+          ['1', 'Ceremony Styling & Design', 'Not Yet Started', '', '', ''],
+          ['2', 'Signature Reception Styling', '', '', '', ''],
+          ['3', 'Photo & Video Coverage', '', '', '', ''],
+          ['4', 'Cake, Invitations & Giveaways', '', 'Instead of 5 layer cake can we convert it into more cupcakes?', '', ''],
+          ['5', 'Sounds, Lights & Effects', '', 'except the LED Wall', '', ''],
+          ['6', 'Bridal Car', '', 'Vintage Jaguar', '', ''],
+          ['7', 'Flowers', '', '', '', ''],
+          ['7.1', 'bridal bouquet', '', '', '', ''],
+          ['7.2', 'Complete entourage flowers and accessories.', '', '', '', ''],
+          ['7.3', 'Flower girl baskets with petals.', '', 'Three Ladies', '', ''],
+          ['8', 'Hair & Makeup', '', '', '', ''],
+          ['', 'Prenup trial hair and makeup.', '', '', '', ''],
+          ['', 'Bride and groom styling (same preparation place).', '', '', '', ''],
+          ['', '4 additional heads (mother, maid of honor, etc.).', '', 'Mothers of bride and groom, Maid of Honor and Sister of', '', ''],
+          ['', 'Airbrush makeup with unlimited retouch before reception.', '', '', '', ''],
+          ['9', 'Entertainment', '', 'Will submit list of songs', '', ''],
+          ['10', 'Specialty Stations', '', 'Will not avail the mobile bar due to corkage :(', '', ''],
+          ['', 'Candy buffet station with pastries.', '', '', '', ''],
+          ['', 'Donut wall for guests.', '', '', '', ''],
+          ['', 'Styled photo op wall.', '', '', '', ''],
+          ['11', 'On-the-Day Coordination', '', '', '', ''],
+          ['', '1 professional program emcee.', '', '', '', ''],
+          ['', '4 coordinators from preparation to reception.', '', '', '', ''],
+          ['', 'Dedicated bride and groom managers.', '', '', '', ''],
+          ['', 'Coordinators equipped with comms and emergency kits.', '', '', '', ''],
+          ['12', 'OTHER Freebies', '', '', '', ''],
+          ['', 'Party poppers.', '', '', '', ''],
+          ['', 'Sofa/couch for the couple.', '', '', '', ''],
+          ['', 'Fog machine effect.', '', '', '', ''],
+          ['', 'Chocolate fondue station with sweet treats.', '', '', '', ''],
+          ['', 'Brewed coffee station.', '', '', '', ''],
+          ['', 'Use of mannequin for gown.', '', '', '', ''],
+          ['', 'Aisle carpet (if needed).', '', '', '', ''],
+          ['', '', '', 'TOTAL', '499,000.00', ''],
+          ['', 'Not Included in the Package', '', '', '', ''],
+          ['1', 'Trusses', 'Not Yet Started', '', '120,000.00', ''],
+          ['2', 'Pre-nup Location', 'Not Yet Started', '', '', ''],
+          ['3', 'E-invite', 'Not Yet Started', '', '3,000.00', ''],
+          ['4', 'SET UP', 'Not Yet Started', '', '45,000.00', ''],
+          ['5', 'Crew Meals', 'Not Yet Started', '', '', ''],
+        ],
+      },
+      {
+        name: 'AddL expense',
+        headers: ['NO.', 'PARTICULARS', 'ESTIMATED COST', 'ACTUAL COST', 'STATUS', 'REMARKS'],
+        rows: [
+          ['##', 'CHURCH', '5,000.00', '', 'Not yet started', ''],
+          ['', 'Pre- Cana Seminar', '3,000.00', '', '', ''],
+          ['', 'Birth Certificate', '', '', '', ''],
+          ['', 'Baptismal & Confirmation Certificate for Marriage Purpose', '', '', '', '6 months validity'],
+          ['', 'License from Civil registrar', '', '', '', ''],
+          ['', 'Cenomar from PSA', '', '', '', '2 months Validity'],
+          ['', '2x2 ID Picture', '', '', '', ''],
+          ['', 'Marriage Banns & Permits', '', '', '', ''],
+          ['', 'Church Offerings / Candles', '', '', '', ''],
+          ['##', 'Bridal Gown', '', '', '', ''],
+          ['', "Groom's Suit", '', '', '', ''],
+          ['##', 'Hotel Accomodation', '15,000.00', '', '', '25% off'],
+          ['##', 'Crew Meals', '10,000.00', '', '', ''],
+          ['##', 'Corkages', '', '', '', ''],
+          ['', 'GRAND TOTAL', '33,000.00', '0.00', '', ''],
+        ],
+      },
+      {
+        name: 'Payment',
+        headers: ['DATE', 'PARTICULARS / VENDOR', 'AMOUNT PAID', 'PAYMENT METHOD', 'STATUS', 'REMARKS'],
+        rows: [],
       },
     ];
 
@@ -376,6 +586,9 @@
     let currentFilter = 'all';
     let activePageTab = 'schedule';
     let activeExcelTab = 0;
+    let editingRowIndex = null;
+    let addRowTargetSection = 'main';
+    let selectedTotalCostCell = null;
     let supabase = null;
     let pollTimer = null;
     let isRemoteUpdate = false;
@@ -388,6 +601,235 @@
     }
     function cloneSheets() {
       return JSON.parse(JSON.stringify(DEFAULT_EXCEL_SHEETS));
+    }
+
+    function parseMoney(val) {
+      if (val === null || val === undefined) return 0;
+      const cleaned = String(val).replace(/,/g, '').replace(/[^0-9.-]/g, '');
+      const num = parseFloat(cleaned);
+      return Number.isFinite(num) ? num : 0;
+    }
+
+    function formatMoney(num) {
+      return Number(num || 0).toLocaleString('en-US', {
+        minimumFractionDigits: 2,
+        maximumFractionDigits: 2,
+      });
+    }
+
+    function formatEstimatedCostInput(val) {
+      const str = String(val ?? '').trim();
+      if (!str) return '';
+      const cleaned = str.replace(/,/g, '');
+      if (!/^-?\d+(\.\d+)?$/.test(cleaned)) return str;
+      return formatMoney(parseFloat(cleaned));
+    }
+
+    function isValidCostInput(val) {
+      const str = String(val ?? '').trim();
+      if (!str) return true;
+      const cleaned = str.replace(/,/g, '');
+      return /^-?\d+(\.\d+)?$/.test(cleaned);
+    }
+
+    function normalizeWedding2028NoColumn(sheets) {
+      if (!Array.isArray(sheets)) return;
+      const renameMap = {
+        'TOTAL COST': 'Total Cost',
+        'WEDDING 2028': 'Wedding 2028',
+        'PAYMENT': 'Payment',
+        'AddL expense': 'Additional Expenses',
+      };
+      sheets.forEach((s) => {
+        if (s && renameMap[s.name]) {
+          s.name = renameMap[s.name];
+        }
+      });
+      ['Wedding 2028', 'Awesome Package'].forEach((sheetName) => {
+        const sheet = sheets.find((s) => s?.name === sheetName);
+        if (!sheet || !Array.isArray(sheet.rows)) return;
+        sheet.rows.forEach((row) => {
+          if (!row || row[0] === undefined || row[0] === null) return;
+          const str = String(row[0]).trim();
+          if (/^\d+\.00$/.test(str)) {
+            row[0] = str.replace(/\.00$/, '');
+          } else if (/^\d+\.\d0$/.test(str)) {
+            row[0] = str.replace(/0$/, '');
+          }
+        });
+      });
+    }
+
+    function isTotalCostSummaryLabel(label) {
+      const upper = String(label || '').trim().toUpperCase();
+      return (
+        upper.startsWith('TOTAL:') ||
+        upper === 'TOTAL' ||
+        upper.startsWith('LESS:') ||
+        upper === 'LESS' ||
+        upper.startsWith('TOTAL DEDUCTION') ||
+        upper.startsWith('GRAND TOTAL')
+      );
+    }
+
+    function recalculateTotalCostSheet(sheet) {
+      if (!sheet || sheet.name !== 'Total Cost') return;
+
+      let totalIdx = -1;
+      let lessIdx = -1;
+      let deductionsIdx = -1;
+      let grandTotalIdx = -1;
+
+      sheet.rows.forEach((row, idx) => {
+        const upper = String(row?.[1] || '').trim().toUpperCase();
+        if (upper === 'TOTAL:' || upper === 'TOTAL') totalIdx = idx;
+        else if (upper.startsWith('LESS:') || upper === 'LESS') lessIdx = idx;
+        else if (upper.startsWith('TOTAL DEDUCTION')) deductionsIdx = idx;
+        else if (upper.startsWith('GRAND TOTAL')) grandTotalIdx = idx;
+      });
+
+      const firstSummaryIdx = [totalIdx, lessIdx, deductionsIdx, grandTotalIdx]
+        .filter((i) => i !== -1)
+        .reduce((min, i) => Math.min(min, i), sheet.rows.length);
+
+      let estSum = 0;
+      let actSum = 0;
+      let itemCounter = 1;
+      for (let i = 0; i < firstSummaryIdx; i++) {
+        const row = sheet.rows[i];
+        if (!row) continue;
+        row[0] = String(itemCounter++);
+        if (row[2] !== undefined && String(row[2]).trim() !== '') {
+          row[2] = formatEstimatedCostInput(row[2]);
+        }
+        if (row[3] !== undefined && String(row[3]).trim() !== '') {
+          row[3] = formatEstimatedCostInput(row[3]);
+        }
+        estSum += parseMoney(row[2]);
+        actSum += parseMoney(row[3]);
+      }
+
+      if (lessIdx !== -1 && String(sheet.rows[lessIdx]?.[2] ?? '').trim() !== '') {
+        sheet.rows[lessIdx][2] = formatEstimatedCostInput(sheet.rows[lessIdx][2]);
+      }
+      if (lessIdx !== -1 && String(sheet.rows[lessIdx]?.[3] ?? '').trim() !== '') {
+        sheet.rows[lessIdx][3] = formatEstimatedCostInput(sheet.rows[lessIdx][3]);
+      }
+
+      const lessEst = lessIdx !== -1 ? parseMoney(sheet.rows[lessIdx]?.[2]) : 0;
+      const lessAct = lessIdx !== -1 ? parseMoney(sheet.rows[lessIdx]?.[3]) : 0;
+
+      if (totalIdx !== -1) {
+        sheet.rows[totalIdx][0] = '';
+        sheet.rows[totalIdx][2] = formatMoney(estSum);
+        sheet.rows[totalIdx][3] = formatMoney(actSum);
+      }
+      if (deductionsIdx !== -1) {
+        sheet.rows[deductionsIdx][0] = '';
+        sheet.rows[deductionsIdx][2] = formatMoney(lessEst);
+        sheet.rows[deductionsIdx][3] = formatMoney(lessAct);
+      }
+      if (grandTotalIdx !== -1) {
+        sheet.rows[grandTotalIdx][0] = '';
+        sheet.rows[grandTotalIdx][2] = formatMoney(estSum - lessEst);
+        sheet.rows[grandTotalIdx][3] = formatMoney(actSum - lessAct);
+      }
+    }
+
+    function getNextTotalCostNumber(sheet) {
+      let count = 0;
+      for (const row of sheet.rows) {
+        if (isTotalCostSummaryLabel(row?.[1])) break;
+        count += 1;
+      }
+      return String(count + 1);
+    }
+
+    function getNextSheetNumber(sheet, targetSection = 'main') {
+      if (!sheet || !Array.isArray(sheet.rows)) return '1';
+      if (sheet.name === 'Total Cost') return getNextTotalCostNumber(sheet);
+
+      if (sheet.name === 'Additional Expenses') {
+        let count = 0;
+        for (const row of sheet.rows) {
+          if (isTotalCostSummaryLabel(row?.[1])) break;
+          count += 1;
+        }
+        return String(count + 1);
+      }
+
+      if (sheet.name === 'Awesome Package') {
+        const splitIdx = sheet.rows.findIndex(
+          (r) => String(r?.[1] || '').trim().toUpperCase() === 'NOT INCLUDED IN THE PACKAGE'
+        );
+        if (targetSection === 'not-included' && splitIdx !== -1) {
+          let maxNum = 0;
+          for (let i = splitIdx + 1; i < sheet.rows.length; i++) {
+            const val = parseInt(String(sheet.rows[i]?.[0] || '').trim(), 10);
+            if (Number.isFinite(val) && val > maxNum) maxNum = val;
+          }
+          return String(maxNum + 1);
+        } else {
+          const endIdx = splitIdx !== -1 ? splitIdx : sheet.rows.length;
+          let maxNum = 0;
+          for (let i = 0; i < endIdx; i++) {
+            const val = parseInt(String(sheet.rows[i]?.[0] || '').trim(), 10);
+            if (Number.isFinite(val) && val > maxNum) maxNum = val;
+          }
+          return String(maxNum + 1);
+        }
+      }
+
+      if (sheet.name === 'Wedding 2028') {
+        let maxNum = 0;
+        for (const row of sheet.rows) {
+          const val = parseInt(String(row?.[0] || '').trim(), 10);
+          if (Number.isFinite(val) && val > maxNum) maxNum = val;
+        }
+        return String(maxNum + 1);
+      }
+
+      return '';
+    }
+
+    function recalculateAddlExpenseSheet(sheet) {
+      if (!sheet || sheet.name !== 'Additional Expenses') return;
+
+      let totalIdx = -1;
+      sheet.rows.forEach((row, idx) => {
+        const upper = String(row?.[1] || '').trim().toUpperCase();
+        if (upper === 'GRAND TOTAL' || upper === 'TOTAL' || upper === 'TOTAL:') {
+          totalIdx = idx;
+        }
+      });
+
+      const endIdx = totalIdx !== -1 ? totalIdx : sheet.rows.length;
+      let estSum = 0;
+      let actSum = 0;
+      let itemCounter = 1;
+
+      for (let i = 0; i < endIdx; i++) {
+        const row = sheet.rows[i];
+        if (!row) continue;
+        row[0] = String(itemCounter++);
+        if (row[2] !== undefined && String(row[2]).trim() !== '') {
+          row[2] = formatEstimatedCostInput(row[2]);
+        }
+        if (row[3] !== undefined && String(row[3]).trim() !== '') {
+          row[3] = formatEstimatedCostInput(row[3]);
+        }
+        estSum += parseMoney(row[2]);
+        actSum += parseMoney(row[3]);
+      }
+
+      if (totalIdx !== -1) {
+        sheet.rows[totalIdx][0] = '';
+        sheet.rows[totalIdx][1] = 'TOTAL';
+        sheet.rows[totalIdx][2] = formatMoney(estSum);
+        sheet.rows[totalIdx][3] = formatMoney(actSum);
+      } else {
+        sheet.rows.push(['', 'TOTAL', formatMoney(estSum), formatMoney(actSum), '', '']);
+      }
     }
 
     function escapeHtml(str) {
@@ -413,11 +855,13 @@
         if (!raw) return null;
         const parsed = JSON.parse(raw);
         if (Array.isArray(parsed?.sections)) {
+          const excelSheets = hasAllWorkbookTabs(parsed.excelSheets)
+            ? parsed.excelSheets
+            : cloneSheets();
+          normalizeWedding2028NoColumn(excelSheets);
           return {
             sections: parsed.sections,
-            excelSheets: Array.isArray(parsed.excelSheets) && parsed.excelSheets.length
-              ? parsed.excelSheets
-              : cloneSheets(),
+            excelSheets,
           };
         }
       } catch (err) {
@@ -482,9 +926,10 @@
           hubState.sections = parsed;
         } else if (parsed && Array.isArray(parsed.sections)) {
           hubState.sections = parsed.sections;
-          hubState.excelSheets = Array.isArray(parsed.excelSheets) && parsed.excelSheets.length
+          hubState.excelSheets = hasAllWorkbookTabs(parsed.excelSheets)
             ? parsed.excelSheets
             : cloneSheets();
+          normalizeWedding2028NoColumn(hubState.excelSheets);
         }
         saveLocalState();
         renderAll();
@@ -698,7 +1143,9 @@
         return `
           <section class="bg-white/45 backdrop-blur-md rounded-3xl border border-white/70 shadow-sm hover:shadow-md transition-shadow overflow-hidden grid grid-cols-1 md:grid-cols-12">
             <div class="md:col-span-3 bg-gradient-to-br from-terracotta/90 via-terracotta to-dusty/85 text-cream-light px-5 py-6 flex flex-col items-center justify-center text-center gap-1.5">
-              ${ICONS[section.icon] || ICONS.calendar}
+              <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-white/20 backdrop-blur-sm border border-white/30 shadow-inner flex items-center justify-center mb-1">
+                ${ICONS[section.icon] || ICONS.calendar}
+              </div>
               <h2 class="font-serif-display text-2xl font-semibold leading-tight">${escapeHtml(section.title)}</h2>
               <p class="text-xs text-cream-light/90">${escapeHtml(section.range)}</p>
               <span class="px-3 py-0.5 rounded-full text-[10px] font-bold tracking-widest uppercase bg-white/25 backdrop-blur-sm text-cream-light mt-0.5">${escapeHtml(section.priority)}</span>
@@ -749,18 +1196,14 @@
       }
 
       if (titleEl) titleEl.textContent = current.name;
-      if (metaEl) metaEl.textContent = `${current.rows.length} rows • Click any cell to edit & sync live`;
+      if (metaEl) metaEl.textContent = `${current.rows.length} rows`;
 
-      current.headers.forEach((h, i) => {
-        const input = document.getElementById(`new-row-col${i + 1}`);
-        if (input) {
-          input.placeholder = h || `Column ${i + 1}`;
-          input.classList.remove('hidden');
-        }
-      });
-      for (let i = current.headers.length; i < 4; i++) {
-        const input = document.getElementById(`new-row-col${i + 1}`);
-        if (input) input.classList.add('hidden');
+      if (current.name === 'Total Cost') {
+        recalculateTotalCostSheet(current);
+      } else if (current.name === 'Additional Expenses') {
+        recalculateAddlExpenseSheet(current);
+      } else if (current.name === 'Wedding 2028' || current.name === 'Awesome Package') {
+        normalizeWedding2028NoColumn(sheets);
       }
 
       const thead = current.headers
@@ -768,39 +1211,570 @@
         .join('');
 
       const tbody = current.rows.length
-        ? current.rows.map((row, rIdx) => `
-            <tr class="border-b border-white/60 last:border-b-0 hover:bg-white/40 transition-colors">
-              ${current.headers.map((_, cIdx) => `
+        ? current.rows.map((row, rIdx) => {
+            const isTotalCost = current.name === 'Total Cost';
+            const isAddlExpense = current.name === 'Additional Expenses';
+            const isWedding2028 = current.name === 'Wedding 2028';
+            const upperLabel = String(row?.[1] || '').trim().toUpperCase();
+            const isSummaryRow = (isTotalCost || isAddlExpense) && isTotalCostSummaryLabel(upperLabel);
+            const isComputedRow = isSummaryRow && !upperLabel.startsWith('LESS');
+            const isGrandTotal = isSummaryRow && (upperLabel.startsWith('GRAND TOTAL') || (isAddlExpense && (upperLabel === 'TOTAL' || upperLabel === 'TOTAL:')));
+
+            return `
+            <tr class="border-b border-white/60 last:border-b-0 ${isGrandTotal ? 'bg-terracotta-soft/70 font-bold' : isSummaryRow ? 'bg-white/60 font-semibold' : 'hover:bg-white/40'} transition-colors">
+              ${current.headers.map((_, cIdx) => {
+                if (isSummaryRow && cIdx === 0) {
+                  return '';
+                }
+                if (isSummaryRow && cIdx === 1) {
+                  return `
+                <td colspan="2" class="px-4 py-2.5 text-left text-xs sm:text-sm ${isGrandTotal ? 'font-bold text-terracotta-dark' : 'font-semibold text-charcoal'} select-none whitespace-nowrap">
+                  ${escapeHtml(row[1] ?? '')}
+                </td>
+              `;
+                }
+                const isReadOnlyComputedCell = isComputedRow && (cIdx === 2 || cIdx === 3);
+                if (isTotalCost && cIdx === 4 && !isSummaryRow) {
+                  const statusVal = row[cIdx] ?? '';
+                  return `
+                <td class="px-3 sm:px-4 py-2 text-xs sm:text-sm text-charcoal">
+                  <select
+                    data-sheet-row="${rIdx}"
+                    data-sheet-col="${cIdx}"
+                    class="sheet-cell-input w-full px-2.5 py-1.5 text-xs sm:text-sm rounded-xl border border-cream-border bg-white/80 hover:border-terracotta/50 focus:bg-white focus:border-terracotta focus:outline-none transition-colors cursor-pointer"
+                  >
+                    <option value="" ${statusVal === '' ? 'selected' : ''}>Select status...</option>
+                    <option value="Fully Paid" ${statusVal === 'Fully Paid' ? 'selected' : ''}>Fully Paid</option>
+                    <option value="Downpayment" ${statusVal === 'Downpayment' ? 'selected' : ''}>Downpayment</option>
+                  </select>
+                </td>
+              `;
+                }
+                if (isWedding2028 && (cIdx === 2 || cIdx === 3)) {
+                  const currentVal = String(row[cIdx] ?? '').trim();
+                  const options = cIdx === 2
+                    ? ['INCLUDED', 'EXCLUDED', 'OTHER SUPPLIER', 'NOT INCLUDED']
+                    : ['WILL NOT AVAIL', 'WILL AVAIL', 'OTHER SUPPLIER', 'NOT INCLUDED'];
+                  const hasCustomVal = currentVal !== '' && !options.includes(currentVal);
+                  return `
+                <td class="px-3 sm:px-4 py-2 text-xs sm:text-sm text-charcoal">
+                  <select
+                    data-sheet-row="${rIdx}"
+                    data-sheet-col="${cIdx}"
+                    class="sheet-cell-input w-full px-2.5 py-1.5 text-xs sm:text-sm rounded-xl border border-cream-border bg-white/80 hover:border-terracotta/50 focus:bg-white focus:border-terracotta focus:outline-none transition-colors cursor-pointer"
+                  >
+                    <option value="" ${currentVal === '' ? 'selected' : ''}>Select option...</option>
+                    ${hasCustomVal ? `<option value="${escapeHtml(currentVal)}" selected>${escapeHtml(currentVal)}</option>` : ''}
+                    ${options.map((opt) => `<option value="${escapeHtml(opt)}" ${currentVal === opt ? 'selected' : ''}>${escapeHtml(opt)}</option>`).join('')}
+                  </select>
+                </td>
+              `;
+                }
+                if (isAddlExpense && cIdx === 4 && !isSummaryRow) {
+                  const statusVal = String(row[cIdx] ?? '').trim();
+                  const statusOptions = ['Not Yet Started', 'In Progress', 'Done'];
+                  const hasCustomVal = statusVal !== '' && !statusOptions.includes(statusVal);
+                  return `
+                <td class="px-3 sm:px-4 py-2 text-xs sm:text-sm text-charcoal">
+                  <select
+                    data-sheet-row="${rIdx}"
+                    data-sheet-col="${cIdx}"
+                    class="sheet-cell-input w-full px-2.5 py-1.5 text-xs sm:text-sm rounded-xl border border-cream-border bg-white/80 hover:border-terracotta/50 focus:bg-white focus:border-terracotta focus:outline-none transition-colors cursor-pointer"
+                  >
+                    <option value="" ${statusVal === '' ? 'selected' : ''}>Select status...</option>
+                    ${hasCustomVal ? `<option value="${escapeHtml(statusVal)}" selected>${escapeHtml(statusVal)}</option>` : ''}
+                    ${statusOptions.map((opt) => `<option value="${escapeHtml(opt)}" ${statusVal === opt ? 'selected' : ''}>${escapeHtml(opt)}</option>`).join('')}
+                  </select>
+                </td>
+              `;
+                }
+                if ((isTotalCost || isAddlExpense) && !isReadOnlyComputedCell) {
+                  const isSelected =
+                    selectedTotalCostCell &&
+                    selectedTotalCostCell.row === rIdx &&
+                    selectedTotalCostCell.col === cIdx;
+                  return `
+                <td class="px-3 sm:px-4 py-2 text-xs sm:text-sm text-charcoal">
+                  <div
+                    data-total-cost-cell="true"
+                    data-sheet-row="${rIdx}"
+                    data-sheet-col="${cIdx}"
+                    class="flex items-center justify-between gap-2 rounded-lg px-2 py-1 min-h-[2rem] cursor-pointer border ${isSelected ? 'border-terracotta bg-white/85' : 'border-transparent hover:border-white hover:bg-white/60'} transition-colors"
+                  >
+                    <span class="truncate">${escapeHtml(row[cIdx] ?? '')}</span>
+                    ${isSelected ? `<button type="button" data-edit-row="${rIdx}" data-edit-col="${cIdx}" class="edit-total-cost-btn shrink-0 px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-gradient-to-r from-terracotta to-dusty text-cream-light shadow-sm hover:opacity-95 transition-opacity">Edit</button>` : ''}
+                  </div>
+                </td>
+              `;
+                }
+                if (isWedding2028 && cIdx !== 2 && cIdx !== 3) {
+                  const isSelected =
+                    selectedTotalCostCell &&
+                    selectedTotalCostCell.row === rIdx &&
+                    selectedTotalCostCell.col === cIdx;
+                  return `
+                <td class="px-3 sm:px-4 py-2 text-xs sm:text-sm text-charcoal">
+                  <div
+                    data-total-cost-cell="true"
+                    data-sheet-row="${rIdx}"
+                    data-sheet-col="${cIdx}"
+                    class="flex items-center justify-between gap-2 rounded-lg px-2 py-1 min-h-[2rem] cursor-pointer border ${isSelected ? 'border-terracotta bg-white/85' : 'border-transparent hover:border-white hover:bg-white/60'} transition-colors"
+                  >
+                    <span class="truncate">${escapeHtml(row[cIdx] ?? '')}</span>
+                    ${isSelected ? `<button type="button" data-edit-row="${rIdx}" data-edit-col="${cIdx}" class="edit-total-cost-btn shrink-0 px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-gradient-to-r from-terracotta to-dusty text-cream-light shadow-sm hover:opacity-95 transition-opacity">Edit</button>` : ''}
+                  </div>
+                </td>
+              `;
+                }
+                return `
                 <td class="px-3 sm:px-4 py-2 text-xs sm:text-sm text-charcoal">
                   <input
                     type="text"
                     value="${escapeHtml(row[cIdx] ?? '')}"
                     data-sheet-row="${rIdx}"
                     data-sheet-col="${cIdx}"
-                    class="sheet-cell-input w-full bg-transparent rounded-lg px-2 py-1 border border-transparent hover:border-white focus:bg-white/90 focus:border-terracotta focus:outline-none"
+                    ${isReadOnlyComputedCell ? 'readonly title="Auto-calculated"' : ''}
+                    class="sheet-cell-input w-full bg-transparent rounded-lg px-2 py-1 border border-transparent ${isReadOnlyComputedCell ? 'cursor-default font-bold text-terracotta-dark focus:outline-none' : 'hover:border-white focus:bg-white/90 focus:border-terracotta focus:outline-none'}"
                   />
                 </td>
-              `).join('')}
+              `;
+              }).join('')}
               <td class="px-3 py-2 text-right whitespace-nowrap">
-                <button type="button" data-delete-row="${rIdx}" class="delete-sheet-row px-2.5 py-1 rounded-full text-xs font-semibold text-terracotta-dark hover:bg-terracotta-soft transition-colors">
-                  Remove
-                </button>
+                ${isSummaryRow ? '' : `<button type="button" data-delete-row="${rIdx}" class="delete-sheet-row text-xs font-semibold text-terracotta-dark hover:underline">Remove</button>`}
               </td>
             </tr>
-          `).join('')
-        : `<tr><td colspan="${current.headers.length + 1}" class="px-4 py-6 text-center text-xs text-charcoal-muted italic">No rows yet. Use "+ Add Row" above to add one.</td></tr>`;
+          `;
+          }).join('')
+        : `<tr><td colspan="${current.headers.length + 1}" class="px-4 py-6 text-center text-xs text-charcoal-muted italic">No rows yet. Click &ldquo;+ Add Row&rdquo; above to get started.</td></tr>`;
+
+      const splitIdx = current.name === 'Awesome Package'
+        ? current.rows.findIndex((r) => String(r?.[1] || '').trim().toUpperCase() === 'NOT INCLUDED IN THE PACKAGE')
+        : -1;
+
+      if (splitIdx !== -1) {
+        let mainEstTotal = 0;
+        let mainActTotal = 0;
+        let mainTotalRowIdx = -1;
+
+        for (let i = 0; i < splitIdx; i++) {
+          const r = current.rows[i];
+          const label = String(r?.[3] || r?.[1] || '').trim().toUpperCase();
+          if (label === 'GRAND TOTAL' || label === 'TOTAL') {
+            mainTotalRowIdx = i;
+            if (r) r[3] = 'TOTAL';
+            mainEstTotal = parseMoney(r?.[4]);
+            mainActTotal = parseMoney(r?.[5]);
+          }
+        }
+
+        const notIncludedRows = current.rows.slice(splitIdx + 1);
+        let notIncludedEstTotal = 0;
+        let notIncludedActTotal = 0;
+        notIncludedRows.forEach((r) => {
+          notIncludedEstTotal += parseMoney(r?.[4]);
+          notIncludedActTotal += parseMoney(r?.[5]);
+        });
+
+        const discounts = current.discounts || {
+          main: { est: '', act: '' },
+          notIncluded: { est: '', act: '' },
+        };
+        const mainLessEst = parseMoney(discounts.main?.est);
+        const mainLessAct = parseMoney(discounts.main?.act);
+        const notIncLessEst = parseMoney(discounts.notIncluded?.est);
+        const notIncLessAct = parseMoney(discounts.notIncluded?.act);
+
+        const renderSimpleRows = (rowsSubset, offset) => rowsSubset.map((row, localIdx) => {
+          const rIdx = offset + localIdx;
+          const isMainTotal = rIdx === mainTotalRowIdx;
+          if (isMainTotal) {
+            return `
+              <tr class="border-b border-white/60 last:border-b-0 bg-terracotta-soft/70 font-bold transition-colors">
+                <td colspan="4" class="px-4 py-2.5 text-left text-xs sm:text-sm font-bold text-terracotta-dark select-none whitespace-nowrap">
+                  TOTAL
+                </td>
+                <td class="px-3 sm:px-4 py-2 text-xs sm:text-sm text-charcoal">
+                  <div
+                    data-total-cost-cell="true"
+                    data-sheet-row="${rIdx}"
+                    data-sheet-col="4"
+                    class="flex items-center justify-between gap-2 rounded-lg px-2 py-1 min-h-[2rem] cursor-pointer border ${selectedTotalCostCell && selectedTotalCostCell.row === rIdx && selectedTotalCostCell.col === 4 ? 'border-terracotta bg-white/85' : 'border-transparent hover:border-white hover:bg-white/60'} transition-colors font-bold text-terracotta-dark"
+                  >
+                    <span class="truncate">${escapeHtml(row[4] ?? '')}</span>
+                    ${selectedTotalCostCell && selectedTotalCostCell.row === rIdx && selectedTotalCostCell.col === 4 ? `<button type="button" data-edit-row="${rIdx}" data-edit-col="4" class="edit-total-cost-btn shrink-0 px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-gradient-to-r from-terracotta to-dusty text-cream-light shadow-sm hover:opacity-95 transition-opacity">Edit</button>` : ''}
+                  </div>
+                </td>
+                <td class="px-3 sm:px-4 py-2 text-xs sm:text-sm text-charcoal">
+                  <div
+                    data-total-cost-cell="true"
+                    data-sheet-row="${rIdx}"
+                    data-sheet-col="5"
+                    class="flex items-center justify-between gap-2 rounded-lg px-2 py-1 min-h-[2rem] cursor-pointer border ${selectedTotalCostCell && selectedTotalCostCell.row === rIdx && selectedTotalCostCell.col === 5 ? 'border-terracotta bg-white/85' : 'border-transparent hover:border-white hover:bg-white/60'} transition-colors font-bold text-terracotta-dark"
+                  >
+                    <span class="truncate">${escapeHtml(row[5] ?? '')}</span>
+                    ${selectedTotalCostCell && selectedTotalCostCell.row === rIdx && selectedTotalCostCell.col === 5 ? `<button type="button" data-edit-row="${rIdx}" data-edit-col="5" class="edit-total-cost-btn shrink-0 px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-gradient-to-r from-terracotta to-dusty text-cream-light shadow-sm hover:opacity-95 transition-opacity">Edit</button>` : ''}
+                  </div>
+                </td>
+                <td class="px-3 py-2 text-right whitespace-nowrap"></td>
+              </tr>
+              <tr class="border-b border-white/60 last:border-b-0 bg-white/60 font-semibold transition-colors">
+                <td colspan="4" class="px-4 py-2.5 text-left text-xs sm:text-sm font-semibold text-charcoal select-none whitespace-nowrap">
+                  LESS (DISCOUNTS):
+                </td>
+                <td class="px-3 sm:px-4 py-2 text-xs sm:text-sm text-charcoal">
+                  <input
+                    type="text"
+                    value="${escapeHtml(discounts.main?.est ?? '')}"
+                    placeholder="0.00"
+                    data-discount-section="main"
+                    data-discount-field="est"
+                    class="discount-input w-full bg-transparent rounded-lg px-2 py-1 border border-transparent hover:border-white focus:bg-white/90 focus:border-terracotta focus:outline-none text-xs sm:text-sm font-semibold text-charcoal"
+                  />
+                </td>
+                <td class="px-3 sm:px-4 py-2 text-xs sm:text-sm text-charcoal">
+                  <input
+                    type="text"
+                    value="${escapeHtml(discounts.main?.act ?? '')}"
+                    placeholder="0.00"
+                    data-discount-section="main"
+                    data-discount-field="act"
+                    class="discount-input w-full bg-transparent rounded-lg px-2 py-1 border border-transparent hover:border-white focus:bg-white/90 focus:border-terracotta focus:outline-none text-xs sm:text-sm font-semibold text-charcoal"
+                  />
+                </td>
+                <td class="px-3 py-2 text-right whitespace-nowrap"></td>
+              </tr>
+            `;
+          }
+          return `
+            <tr class="border-b border-white/60 last:border-b-0 hover:bg-white/40 transition-colors">
+              ${current.headers.map((_, cIdx) => {
+                if (cIdx === 2) {
+                  const statusVal = String(row[cIdx] ?? '').trim();
+                  const statusOptions = ['Not Yet Started', 'In Progress', 'Done'];
+                  const hasCustomVal = statusVal !== '' && !statusOptions.includes(statusVal);
+                  return `
+                <td class="px-3 sm:px-4 py-2 text-xs sm:text-sm text-charcoal">
+                  <select
+                    data-sheet-row="${rIdx}"
+                    data-sheet-col="${cIdx}"
+                    class="sheet-cell-input w-full px-2.5 py-1.5 text-xs sm:text-sm rounded-xl border border-cream-border bg-white/80 hover:border-terracotta/50 focus:bg-white focus:border-terracotta focus:outline-none transition-colors cursor-pointer"
+                  >
+                    <option value="" ${statusVal === '' ? 'selected' : ''}>Select status...</option>
+                    ${hasCustomVal ? `<option value="${escapeHtml(statusVal)}" selected>${escapeHtml(statusVal)}</option>` : ''}
+                    ${statusOptions.map((opt) => `<option value="${escapeHtml(opt)}" ${statusVal === opt ? 'selected' : ''}>${escapeHtml(opt)}</option>`).join('')}
+                  </select>
+                </td>
+              `;
+                }
+                const isSelected =
+                  selectedTotalCostCell &&
+                  selectedTotalCostCell.row === rIdx &&
+                  selectedTotalCostCell.col === cIdx;
+                return `
+                <td class="px-3 sm:px-4 py-2 text-xs sm:text-sm text-charcoal">
+                  <div
+                    data-total-cost-cell="true"
+                    data-sheet-row="${rIdx}"
+                    data-sheet-col="${cIdx}"
+                    class="flex items-center justify-between gap-2 rounded-lg px-2 py-1 min-h-[2rem] cursor-pointer border ${isSelected ? 'border-terracotta bg-white/85' : 'border-transparent hover:border-white hover:bg-white/60'} transition-colors"
+                  >
+                    <span class="truncate">${escapeHtml(row[cIdx] ?? '')}</span>
+                    ${isSelected ? `<button type="button" data-edit-row="${rIdx}" data-edit-col="${cIdx}" class="edit-total-cost-btn shrink-0 px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-gradient-to-r from-terracotta to-dusty text-cream-light shadow-sm hover:opacity-95 transition-opacity">Edit</button>` : ''}
+                  </div>
+                </td>
+              `;
+              }).join('')}
+              <td class="px-3 py-2 text-right whitespace-nowrap">
+                <button type="button" data-delete-row="${rIdx}" class="delete-sheet-row text-xs font-semibold text-terracotta-dark hover:underline">Remove</button>
+              </td>
+            </tr>
+          `;
+        }).join('');
+
+        const mainRows = current.rows.slice(0, splitIdx);
+        const grandEstTotal = (mainEstTotal - mainLessEst) + (notIncludedEstTotal - notIncLessEst);
+        const grandActTotal = (mainActTotal - mainLessAct) + (notIncludedActTotal - notIncLessAct);
+
+        const colgroupHtml = `
+          <colgroup>
+            <col class="w-[8%]" />
+            <col class="w-[28%]" />
+            <col class="w-[14%]" />
+            <col class="w-[22%]" />
+            <col class="w-[12%]" />
+            <col class="w-[12%]" />
+            <col class="w-[4%]" />
+          </colgroup>
+        `;
+
+        view.innerHTML = `
+          <div class="bg-white/45 backdrop-blur-md rounded-3xl border border-white/70 shadow-sm overflow-x-auto">
+            <table class="w-full min-w-[640px] table-fixed border-collapse">
+              ${colgroupHtml}
+              <thead>
+                <tr class="bg-white/50">
+                  ${thead}
+                  <th class="px-3 py-3 border-b border-white/70"></th>
+                </tr>
+              </thead>
+              <tbody>${renderSimpleRows(mainRows, 0)}</tbody>
+            </table>
+          </div>
+          <div class="pt-4 space-y-2">
+            <div class="flex flex-wrap items-center justify-between gap-2 px-1">
+              <h3 class="font-serif-display text-xl sm:text-2xl font-bold text-terracotta">Not Included in the Package</h3>
+              <button
+                type="button"
+                id="open-add-not-included-row-btn"
+                class="px-4 py-1.5 text-xs font-semibold rounded-full bg-gradient-to-r from-terracotta to-dusty text-cream-light shadow-sm hover:opacity-95 transition-opacity whitespace-nowrap"
+              >
+                + Add Row
+              </button>
+            </div>
+            <div class="bg-white/45 backdrop-blur-md rounded-3xl border border-white/70 shadow-sm overflow-x-auto">
+              <table class="w-full min-w-[640px] table-fixed border-collapse">
+                ${colgroupHtml}
+                <thead>
+                  <tr class="bg-white/50">
+                    ${thead}
+                    <th class="px-3 py-3 border-b border-white/70"></th>
+                  </tr>
+                </thead>
+                <tbody>
+                  ${notIncludedRows.length ? renderSimpleRows(notIncludedRows, splitIdx + 1) : `<tr><td colspan="${current.headers.length + 1}" class="px-4 py-6 text-center text-xs text-charcoal-muted italic">No items listed under Not Included in the Package.</td></tr>`}
+                  <tr class="bg-terracotta-soft/70 font-bold">
+                    <td colspan="4" class="px-4 py-2.5 text-left text-xs sm:text-sm font-bold text-terracotta-dark select-none whitespace-nowrap">
+                      TOTAL
+                    </td>
+                    <td class="px-5 sm:px-6 py-2 text-xs sm:text-sm font-bold text-terracotta-dark select-none">
+                      ${formatMoney(notIncludedEstTotal)}
+                    </td>
+                    <td class="px-5 sm:px-6 py-2 text-xs sm:text-sm font-bold text-terracotta-dark select-none">
+                      ${formatMoney(notIncludedActTotal)}
+                    </td>
+                    <td class="px-3 py-2 text-right whitespace-nowrap"></td>
+                  </tr>
+                  <tr class="bg-white/60 font-semibold">
+                    <td colspan="4" class="px-4 py-2.5 text-left text-xs sm:text-sm font-semibold text-charcoal select-none whitespace-nowrap">
+                      LESS (DISCOUNTS):
+                    </td>
+                    <td class="px-3 sm:px-4 py-2 text-xs sm:text-sm text-charcoal">
+                      <input
+                        type="text"
+                        value="${escapeHtml(discounts.notIncluded?.est ?? '')}"
+                        placeholder="0.00"
+                        data-discount-section="notIncluded"
+                        data-discount-field="est"
+                        class="discount-input w-full bg-transparent rounded-lg px-2 py-1 border border-transparent hover:border-white focus:bg-white/90 focus:border-terracotta focus:outline-none text-xs sm:text-sm font-semibold text-charcoal"
+                      />
+                    </td>
+                    <td class="px-3 sm:px-4 py-2 text-xs sm:text-sm text-charcoal">
+                      <input
+                        type="text"
+                        value="${escapeHtml(discounts.notIncluded?.act ?? '')}"
+                        placeholder="0.00"
+                        data-discount-section="notIncluded"
+                        data-discount-field="act"
+                        class="discount-input w-full bg-transparent rounded-lg px-2 py-1 border border-transparent hover:border-white focus:bg-white/90 focus:border-terracotta focus:outline-none text-xs sm:text-sm font-semibold text-charcoal"
+                      />
+                    </td>
+                    <td class="px-3 py-2 text-right whitespace-nowrap"></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div class="pt-4">
+            <div class="bg-gradient-to-r from-terracotta/90 via-terracotta to-dusty/85 rounded-3xl border border-white/70 shadow-md overflow-x-auto">
+              <table class="w-full min-w-[640px] table-fixed border-collapse">
+                ${colgroupHtml}
+                <tbody>
+                  <tr class="text-cream-light font-bold">
+                    <td colspan="4" class="px-4 py-3.5 text-left text-sm sm:text-base font-bold tracking-wide select-none whitespace-nowrap">
+                      GRAND TOTAL
+                    </td>
+                    <td class="px-5 sm:px-6 py-3.5 text-sm sm:text-base font-bold select-none">
+                      ${formatMoney(grandEstTotal)}
+                    </td>
+                    <td class="px-5 sm:px-6 py-3.5 text-sm sm:text-base font-bold select-none">
+                      ${formatMoney(grandActTotal)}
+                    </td>
+                    <td class="px-3 py-3.5"></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        `;
+        return;
+      }
 
       view.innerHTML = `
-        <div class="overflow-x-auto rounded-3xl border border-white/70 bg-white/45 backdrop-blur-md shadow-sm">
-          <table class="w-full min-w-[600px] border-collapse">
-            <thead class="bg-white/50"><tr>${thead}<th class="px-3 py-3 text-right text-[11px] font-bold uppercase tracking-wider text-charcoal-muted border-b border-white/70">Action</th></tr></thead>
+        <div class="bg-white/45 backdrop-blur-md rounded-3xl border border-white/70 shadow-sm overflow-x-auto">
+          <table class="w-full min-w-[640px] border-collapse">
+            <thead>
+              <tr class="bg-white/50">
+                ${thead}
+                <th class="px-3 py-3 border-b border-white/70 w-16"></th>
+              </tr>
+            </thead>
             <tbody>${tbody}</tbody>
           </table>
         </div>
       `;
     }
 
+    function openAddRowModal(rowIdx = null, focusCol = null, targetSection = 'main') {
+      const sheet = hubState.excelSheets[activeExcelTab];
+      if (!sheet) return;
+
+      const isEditing = Number.isInteger(rowIdx) && sheet.rows[rowIdx];
+      editingRowIndex = isEditing ? rowIdx : null;
+      addRowTargetSection = targetSection;
+
+      const modal = document.getElementById('add-row-modal');
+      const titleEl = document.getElementById('add-row-modal-title');
+      const submitBtn = document.getElementById('add-row-submit-btn');
+      const fieldsEl = document.getElementById('add-row-fields');
+      if (!modal || !fieldsEl) return;
+
+      if (titleEl) {
+        if (isEditing) {
+          titleEl.textContent = `Edit Row in ${sheet.name}`;
+        } else if (sheet.name === 'Awesome Package' && targetSection === 'not-included') {
+          titleEl.textContent = 'Add Row to Not Included in the Package';
+        } else {
+          titleEl.textContent = `Add Row to ${sheet.name}`;
+        }
+      }
+      if (submitBtn) {
+        submitBtn.textContent = isEditing ? 'Save Changes' : '+ Add to Table';
+      }
+      if (sheet.name === 'Total Cost') {
+        recalculateTotalCostSheet(sheet);
+      } else if (sheet.name === 'Additional Expenses') {
+        recalculateAddlExpenseSheet(sheet);
+      }
+
+      const existingRow = isEditing ? sheet.rows[rowIdx] : null;
+      const upperLabel = String(existingRow?.[1] || '').trim().toUpperCase();
+      const isLessSummaryRow = sheet.name === 'Total Cost' && isEditing && upperLabel.startsWith('LESS');
+      const isAutoNoSheet = ['Total Cost', 'Wedding 2028', 'Awesome Package', 'Additional Expenses'].includes(sheet.name);
+
+      fieldsEl.innerHTML = sheet.headers.map((header, i) => {
+        if (isAutoNoSheet && i === 0) {
+          return '';
+        }
+        const val = existingRow ? (existingRow[i] ?? '') : '';
+        const placeholder = `Enter ${header || `Column ${i + 1}`}`;
+        const requiredAttr = i === 0 && !isEditing ? 'required' : '';
+        const readonlyAttr = isLessSummaryRow && i === 1 ? 'readonly' : '';
+
+        if (sheet.name === 'Total Cost' && i === 4) {
+          return `
+            <div class="space-y-1">
+              <label for="new-row-col${i + 1}" class="block text-[10px] font-bold uppercase tracking-wider text-charcoal-muted">
+                ${escapeHtml(header || 'STATUS')}
+              </label>
+              <select
+                id="new-row-col${i + 1}"
+                class="w-full px-3.5 py-2 text-xs sm:text-sm rounded-2xl border border-cream-border bg-cream-light focus:bg-white focus:border-terracotta focus:outline-none transition-colors"
+              >
+                <option value="" ${val === '' ? 'selected' : ''}>Select status...</option>
+                <option value="Fully Paid" ${val === 'Fully Paid' ? 'selected' : ''}>Fully Paid</option>
+                <option value="Downpayment" ${val === 'Downpayment' ? 'selected' : ''}>Downpayment</option>
+              </select>
+            </div>
+          `;
+        }
+
+        if (sheet.name === 'Additional Expenses' && i === 4) {
+          const currentVal = String(val).trim();
+          const options = ['Not Yet Started', 'In Progress', 'Done'];
+          const hasCustomVal = currentVal !== '' && !options.includes(currentVal);
+          return `
+            <div class="space-y-1">
+              <label for="new-row-col${i + 1}" class="block text-[10px] font-bold uppercase tracking-wider text-charcoal-muted">
+                ${escapeHtml(header || 'STATUS')}
+              </label>
+              <select
+                id="new-row-col${i + 1}"
+                class="w-full px-3.5 py-2 text-xs sm:text-sm rounded-2xl border border-cream-border bg-cream-light focus:bg-white focus:border-terracotta focus:outline-none transition-colors"
+              >
+                <option value="" ${currentVal === '' ? 'selected' : ''}>Select status...</option>
+                ${hasCustomVal ? `<option value="${escapeHtml(currentVal)}" selected>${escapeHtml(currentVal)}</option>` : ''}
+                ${options.map((opt) => `<option value="${escapeHtml(opt)}" ${currentVal === opt ? 'selected' : ''}>${escapeHtml(opt)}</option>`).join('')}
+              </select>
+            </div>
+          `;
+        }
+
+        if (sheet.name === 'Awesome Package' && i === 2) {
+          const currentVal = String(val).trim();
+          const options = ['Not Yet Started', 'In Progress', 'Done'];
+          const hasCustomVal = currentVal !== '' && !options.includes(currentVal);
+          return `
+            <div class="space-y-1">
+              <label for="new-row-col${i + 1}" class="block text-[10px] font-bold uppercase tracking-wider text-charcoal-muted">
+                ${escapeHtml(header || 'STATUS')}
+              </label>
+              <select
+                id="new-row-col${i + 1}"
+                class="w-full px-3.5 py-2 text-xs sm:text-sm rounded-2xl border border-cream-border bg-cream-light focus:bg-white focus:border-terracotta focus:outline-none transition-colors"
+              >
+                <option value="" ${currentVal === '' ? 'selected' : ''}>Select status...</option>
+                ${hasCustomVal ? `<option value="${escapeHtml(currentVal)}" selected>${escapeHtml(currentVal)}</option>` : ''}
+                ${options.map((opt) => `<option value="${escapeHtml(opt)}" ${currentVal === opt ? 'selected' : ''}>${escapeHtml(opt)}</option>`).join('')}
+              </select>
+            </div>
+          `;
+        }
+
+        return `
+          <div class="space-y-1">
+            <label for="new-row-col${i + 1}" class="block text-[10px] font-bold uppercase tracking-wider text-charcoal-muted">
+              ${escapeHtml(header || `Column ${i + 1}`)}
+            </label>
+            <input
+              type="text"
+              id="new-row-col${i + 1}"
+              value="${escapeHtml(val)}"
+              placeholder="${escapeHtml(placeholder)}"
+              ${requiredAttr}
+              ${readonlyAttr}
+              class="w-full px-3.5 py-2 text-xs sm:text-sm rounded-2xl border border-cream-border ${readonlyAttr ? 'bg-cream text-charcoal-muted cursor-default' : 'bg-cream-light focus:bg-white focus:border-terracotta'} focus:outline-none transition-colors"
+            />
+          </div>
+        `;
+      }).join('');
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+
+      const focusTargetId = Number.isInteger(focusCol)
+        ? `new-row-col${focusCol + 1}`
+        : (isAutoNoSheet ? 'new-row-col2' : 'new-row-col1');
+      setTimeout(() => {
+        document.getElementById(focusTargetId)?.focus();
+      }, 50);
+    }
+
+    function closeAddRowModal() {
+      const modal = document.getElementById('add-row-modal');
+      modal?.classList.add('hidden');
+      modal?.classList.remove('flex');
+      editingRowIndex = null;
+      addRowTargetSection = 'main';
+    }
+
     function renderPageTabs() {
+      const schedulePage = document.getElementById('page-schedule');
+      const sheetsPage = document.getElementById('page-sheets');
+      const isSchedule = activePageTab === 'schedule';
+
+      schedulePage?.classList.toggle('hidden', !isSchedule);
+      sheetsPage?.classList.toggle('hidden', isSchedule);
+
       document.querySelectorAll('.page-tab-btn').forEach((btn) => {
         const active = btn.dataset.pageTab === activePageTab;
         btn.classList.toggle('bg-gradient-to-r', active);
@@ -810,28 +1784,24 @@
         btn.classList.toggle('shadow-md', active);
         btn.classList.toggle('shadow-terracotta/25', active);
         btn.classList.toggle('text-charcoal-muted', !active);
-        btn.classList.toggle('hover:text-charcoal', !active);
-        btn.classList.toggle('hover:bg-white/70', !active);
       });
-      const isSheetTab = activePageTab.startsWith('sheet-');
-      document.getElementById('page-schedule')?.classList.toggle('hidden', activePageTab !== 'schedule');
-      document.getElementById('page-sheets')?.classList.toggle('hidden', !isSheetTab);
     }
 
     function renderAll() {
+      renderSections();
       renderExcelTabs();
       renderPageTabs();
-      renderSections();
     }
 
     function bindEvents() {
       document.getElementById('primary-tabs-nav')?.addEventListener('click', (e) => {
         const btn = e.target.closest('.page-tab-btn');
         if (!btn) return;
-        const tab = btn.dataset.pageTab || 'schedule';
-        activePageTab = tab;
-        if (tab.startsWith('sheet-')) {
-          activeExcelTab = Number(tab.replace('sheet-', '')) || 0;
+        const tabKey = btn.dataset.pageTab || 'schedule';
+        activePageTab = tabKey;
+        if (tabKey.startsWith('sheet-')) {
+          activeExcelTab = Number(tabKey.replace('sheet-', '')) || 0;
+          selectedTotalCostCell = null;
           renderExcelTabs();
         }
         renderPageTabs();
@@ -899,44 +1869,219 @@
       });
 
       document.getElementById('excel-sheet-view')?.addEventListener('click', (e) => {
+        const addNotIncludedBtn = e.target.closest('#open-add-not-included-row-btn');
+        if (addNotIncludedBtn) {
+          openAddRowModal(null, null, 'not-included');
+          return;
+        }
+
+        const editBtn = e.target.closest('.edit-total-cost-btn');
+        if (editBtn) {
+          const rIdx = Number(editBtn.dataset.editRow);
+          const cIdx = Number(editBtn.dataset.editCol);
+          openAddRowModal(rIdx, cIdx);
+          return;
+        }
+
+        const totalCostCell = e.target.closest('[data-total-cost-cell]');
+        if (totalCostCell) {
+          const rIdx = Number(totalCostCell.dataset.sheetRow);
+          const cIdx = Number(totalCostCell.dataset.sheetCol);
+          if (
+            !selectedTotalCostCell ||
+            selectedTotalCostCell.row !== rIdx ||
+            selectedTotalCostCell.col !== cIdx
+          ) {
+            selectedTotalCostCell = { row: rIdx, col: cIdx };
+            renderExcelTabs();
+          }
+          return;
+        }
+
         const btn = e.target.closest('.delete-sheet-row');
         if (!btn) return;
         const idx = Number(btn.dataset.deleteRow);
         const sheet = hubState.excelSheets[activeExcelTab];
         if (sheet && Number.isInteger(idx)) {
           sheet.rows.splice(idx, 1);
+          selectedTotalCostCell = null;
+          if (sheet.name === 'Total Cost') {
+            recalculateTotalCostSheet(sheet);
+          } else if (sheet.name === 'Additional Expenses') {
+            recalculateAddlExpenseSheet(sheet);
+          }
           renderExcelTabs();
           saveState();
         }
       });
 
       document.getElementById('excel-sheet-view')?.addEventListener('change', (e) => {
+        const discountInput = e.target.closest('.discount-input');
+        if (discountInput) {
+          const section = discountInput.dataset.discountSection;
+          const field = discountInput.dataset.discountField;
+          const sheet = hubState.excelSheets[activeExcelTab];
+          if (sheet && section && field) {
+            if (!isValidCostInput(discountInput.value)) {
+              showToast('Please enter a valid number for discounts.');
+              renderExcelTabs();
+              return;
+            }
+            if (!sheet.discounts) {
+              sheet.discounts = {
+                main: { est: '', act: '' },
+                notIncluded: { est: '', act: '' },
+              };
+            }
+            if (!sheet.discounts[section]) {
+              sheet.discounts[section] = { est: '', act: '' };
+            }
+            sheet.discounts[section][field] = formatEstimatedCostInput(discountInput.value);
+            renderExcelTabs();
+            saveState();
+          }
+          return;
+        }
+
         const input = e.target.closest('.sheet-cell-input');
         if (!input) return;
         const rIdx = Number(input.dataset.sheetRow);
         const cIdx = Number(input.dataset.sheetCol);
         const sheet = hubState.excelSheets[activeExcelTab];
         if (sheet && sheet.rows[rIdx]) {
-          sheet.rows[rIdx][cIdx] = input.value;
+          if ((sheet.name === 'Total Cost' || sheet.name === 'Additional Expenses') && (cIdx === 2 || cIdx === 3)) {
+            if (!isValidCostInput(input.value)) {
+              showToast('Please enter a valid number for cost fields.');
+              renderExcelTabs();
+              return;
+            }
+            sheet.rows[rIdx][cIdx] = formatEstimatedCostInput(input.value);
+          } else if (sheet.name === 'Awesome Package' && (cIdx === 4 || cIdx === 5)) {
+            if (!isValidCostInput(input.value)) {
+              showToast('Please enter a valid number for cost fields.');
+              renderExcelTabs();
+              return;
+            }
+            sheet.rows[rIdx][cIdx] = formatEstimatedCostInput(input.value);
+          } else {
+            sheet.rows[rIdx][cIdx] = input.value;
+          }
+          if (sheet.name === 'Total Cost') {
+            recalculateTotalCostSheet(sheet);
+            renderExcelTabs();
+          } else if (sheet.name === 'Additional Expenses') {
+            recalculateAddlExpenseSheet(sheet);
+            renderExcelTabs();
+          } else if (sheet.name === 'Awesome Package' && (cIdx === 4 || cIdx === 5)) {
+            renderExcelTabs();
+          }
           saveState();
         }
       });
 
+      document.getElementById('open-add-row-modal-btn')?.addEventListener('click', () => openAddRowModal(null));
+      document.getElementById('close-add-row-modal')?.addEventListener('click', closeAddRowModal);
+      document.getElementById('cancel-add-row')?.addEventListener('click', closeAddRowModal);
+      document.getElementById('add-row-modal')?.addEventListener('click', (e) => {
+        if (e.target.id === 'add-row-modal') closeAddRowModal();
+      });
+
       document.getElementById('add-sheet-row-form')?.addEventListener('submit', (e) => {
         e.preventDefault();
-        const c1 = document.getElementById('new-row-col1')?.value.trim() || '';
-        const c2 = document.getElementById('new-row-col2')?.value.trim() || '';
-        const c3 = document.getElementById('new-row-col3')?.value.trim() || '';
-        const c4 = document.getElementById('new-row-col4')?.value.trim() || '';
-        if (!c1) return;
         const sheet = hubState.excelSheets[activeExcelTab];
-        if (sheet) {
-          sheet.rows.push([c1, c2, c3, c4]);
+        if (!sheet) return;
+        const isAutoNoSheet = ['Total Cost', 'Wedding 2028', 'Awesome Package', 'Additional Expenses'].includes(sheet.name);
+        const values = sheet.headers.map((_, i) => {
+          if (isAutoNoSheet && i === 0) return '';
+          return document.getElementById(`new-row-col${i + 1}`)?.value.trim() || '';
+        });
+        if (!values[0] && !values[1] && editingRowIndex === null) return;
+
+        if (sheet.name === 'Total Cost' || sheet.name === 'Additional Expenses') {
+          if (!isValidCostInput(values[2]) || !isValidCostInput(values[3])) {
+            showToast('Please enter valid numbers for Estimated & Actual Cost.');
+            return;
+          }
+          if (values[2]) values[2] = formatEstimatedCostInput(values[2]);
+          if (values[3]) values[3] = formatEstimatedCostInput(values[3]);
+        } else if (sheet.name === 'Awesome Package') {
+          if (!isValidCostInput(values[4]) || !isValidCostInput(values[5])) {
+            showToast('Please enter valid numbers for Estimated & Actual Cost.');
+            return;
+          }
+          if (values[4]) values[4] = formatEstimatedCostInput(values[4]);
+          if (values[5]) values[5] = formatEstimatedCostInput(values[5]);
+        }
+
+        if (editingRowIndex !== null && sheet.rows[editingRowIndex]) {
+          if (isAutoNoSheet) {
+            values[0] = sheet.rows[editingRowIndex][0] || '';
+          }
+          sheet.rows[editingRowIndex] = values;
+          if (sheet.name === 'Total Cost') {
+            recalculateTotalCostSheet(sheet);
+          } else if (sheet.name === 'Additional Expenses') {
+            recalculateAddlExpenseSheet(sheet);
+          }
+          selectedTotalCostCell = null;
           e.target.reset();
+          closeAddRowModal();
           renderExcelTabs();
           saveState();
-          showToast(`Added row to ${sheet.name}`);
+          showToast(`Updated row in ${sheet.name}`);
+          return;
         }
+
+        if (sheet.name === 'Total Cost') {
+          values[0] = getNextTotalCostNumber(sheet);
+          const summaryIdx = sheet.rows.findIndex((r) => isTotalCostSummaryLabel(r?.[1]));
+          if (summaryIdx !== -1) {
+            sheet.rows.splice(summaryIdx, 0, values);
+          } else {
+            sheet.rows.push(values);
+          }
+          recalculateTotalCostSheet(sheet);
+        } else if (sheet.name === 'Additional Expenses') {
+          values[0] = getNextSheetNumber(sheet);
+          const summaryIdx = sheet.rows.findIndex((r) => isTotalCostSummaryLabel(r?.[1]));
+          if (summaryIdx !== -1) {
+            sheet.rows.splice(summaryIdx, 0, values);
+          } else {
+            sheet.rows.push(values);
+          }
+          recalculateAddlExpenseSheet(sheet);
+        } else if (sheet.name === 'Awesome Package') {
+          values[0] = getNextSheetNumber(sheet, addRowTargetSection);
+          const splitIdx = sheet.rows.findIndex((r) => String(r?.[1] || '').trim().toUpperCase() === 'NOT INCLUDED IN THE PACKAGE');
+          if (addRowTargetSection === 'not-included' || splitIdx === -1) {
+            sheet.rows.push(values);
+          } else {
+            let mainTotalIdx = -1;
+            for (let i = 0; i < splitIdx; i++) {
+              const label = String(sheet.rows[i]?.[3] || sheet.rows[i]?.[1] || '').trim().toUpperCase();
+              if (label === 'GRAND TOTAL' || label === 'TOTAL') {
+                mainTotalIdx = i;
+                break;
+              }
+            }
+            const insertIdx = mainTotalIdx !== -1 ? mainTotalIdx : splitIdx;
+            sheet.rows.splice(insertIdx, 0, values);
+          }
+        } else if (sheet.name === 'Wedding 2028') {
+          values[0] = getNextSheetNumber(sheet);
+          sheet.rows.push(values);
+        } else {
+          sheet.rows.push(values);
+        }
+        e.target.reset();
+        closeAddRowModal();
+        renderExcelTabs();
+        saveState();
+        showToast(
+          sheet.name === 'Awesome Package' && addRowTargetSection === 'not-included'
+            ? 'Added row to Not Included in the Package'
+            : `Added row to ${sheet.name}`
+        );
       });
 
       document.getElementById('share-link-btn')?.addEventListener('click', () => {
